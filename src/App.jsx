@@ -10,12 +10,13 @@ import Footer from "./components/Footer";
 
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
-import SafetyTips from "./pages/SafetyTips";
+
 import EmergencyContacts from "./pages/EmergencyContacts";
 import AIAssistant from "./pages/AIAssistant";
  import Weather from "./pages/Weather";
  import Location from "./pages/Location";
- import SOS from "./pages/SOS";
+import SafetyTips from "./pages/Safetytips";
+import SOS from "./pages/Sos";
  import Profile from "./pages/Profile";
  import Stats from "./components/Stats";
  import Banner from "./components/Banner";
