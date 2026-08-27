@@ -1,0 +1,15322 @@
+/* =========================================================
+   SAFETYATRA
+   CRAZY CARTOON TRAVEL THEME
+   PART 1 / 15
+
+   FOUNDATION + GLOBAL WORLD
+========================================================= */
+
+
+/* =========================================================
+   GOOGLE FONT
+========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka:wght@400;500;600;700&display=swap');
+
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+
+  --green: #79d94b;
+  --lime: #c8f542;
+  --yellow: #ffd84d;
+
+  --sky: #72d9ff;
+  --blue: #4b9fff;
+
+  --pink: #ff7fa8;
+  --coral: #ff8066;
+
+  --purple: #9b7cff;
+  --orange: #ffae42;
+
+  --dark-green: #123d32;
+  --deep-green: #082b25;
+
+  --road: #30363d;
+  --road-light: #454b53;
+
+  --cream: #fff9df;
+  --white: #ffffff;
+
+  --shadow:
+    0 18px 40px rgba(8, 43, 37, 0.18);
+
+  --soft-shadow:
+    0 10px 25px rgba(8, 43, 37, 0.12);
+
+  --radius-lg: 35px;
+  --radius-md: 24px;
+  --radius-sm: 16px;
+
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body {
+
+  font-family: "Baloo 2", "Fredoka", sans-serif;
+
+  background:
+    linear-gradient(
+      180deg,
+      #73dcff 0%,
+      #a9ebff 32%,
+      #dff8c8 70%,
+      #b6e985 100%
+    );
+
+  color: var(--dark-green);
+
+  overflow-x: hidden;
+
+}
+
+
+/* =========================================================
+   ROOT
+========================================================= */
+
+#root {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+
+/* =========================================================
+   GENERAL LINKS
+========================================================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* =========================================================
+   BUTTON RESET
+========================================================= */
+
+button {
+
+  font-family: inherit;
+
+  border: none;
+  outline: none;
+
+  cursor: pointer;
+
+}
+
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+  background: var(--yellow);
+  color: var(--dark-green);
+}
+
+
+/* =========================================================
+   CUSTOM SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c332b;
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    linear-gradient(
+      180deg,
+      var(--lime),
+      var(--green),
+      var(--yellow)
+    );
+
+  border-radius: 20px;
+
+  border: 2px solid #0c332b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--yellow);
+}
+
+
+/* =========================================================
+   GLOBAL SECTION
+========================================================= */
+
+section {
+
+  position: relative;
+
+  overflow: hidden;
+
+}
+
+
+/* =========================================================
+   CARTOON BACKGROUND BLOBS
+========================================================= */
+
+section::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 320px;
+  height: 320px;
+
+  border-radius: 50%;
+
+  background: var(--pink);
+
+  opacity: 0.10;
+
+  filter: blur(5px);
+
+  top: 10%;
+  left: -160px;
+
+  pointer-events: none;
+
+  animation:
+    floatingBlob 8s ease-in-out infinite;
+
+}
+
+
+section::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 260px;
+  height: 260px;
+
+  border-radius: 50%;
+
+  background: var(--yellow);
+
+  opacity: 0.13;
+
+  filter: blur(4px);
+
+  bottom: 5%;
+  right: -130px;
+
+  pointer-events: none;
+
+  animation:
+    floatingBlob 10s ease-in-out infinite reverse;
+
+}
+
+
+/* =========================================================
+   BLOB ANIMATION
+========================================================= */
+
+@keyframes floatingBlob {
+
+  0% {
+    transform:
+      translate(0, 0)
+      rotate(0deg)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translate(25px, -30px)
+      rotate(15deg)
+      scale(1.08);
+  }
+
+  100% {
+    transform:
+      translate(0, 0)
+      rotate(0deg)
+      scale(1);
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING DECORATIVE DOTS
+========================================================= */
+
+section {
+
+  background-image:
+
+    radial-gradient(
+      circle at 10% 20%,
+      rgba(255,255,255,0.45) 0 4px,
+      transparent 5px
+    ),
+
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(255,216,77,0.45) 0 5px,
+      transparent 6px
+    ),
+
+    radial-gradient(
+      circle at 70% 80%,
+      rgba(255,127,168,0.35) 0 4px,
+      transparent 5px
+    );
+
+  background-size:
+    180px 180px,
+    240px 240px,
+    200px 200px;
+
+}
+
+
+/* =========================================================
+   COMMON CONTAINER
+========================================================= */
+
+.container {
+
+  width: min(1180px, 92%);
+
+  margin: 0 auto;
+
+}
+
+
+/* =========================================================
+   CARTOON HEADING
+========================================================= */
+
+h1,
+h2,
+h3 {
+
+  font-family: "Fredoka", "Baloo 2", sans-serif;
+
+  letter-spacing: -0.5px;
+
+}
+
+
+/* =========================================================
+   COMMON PLAYFUL BUTTON
+========================================================= */
+
+.btn,
+button {
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+
+}
+
+
+button:hover {
+
+  transform:
+    translateY(-4px)
+    rotate(-1deg);
+
+}
+
+
+button:active {
+
+  transform:
+    translateY(1px)
+    scale(0.97);
+
+}
+
+
+/* =========================================================
+   FLOATING ANIMATION
+========================================================= */
+
+@keyframes gentleFloat {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================================
+   BOUNCE ANIMATION
+========================================================= */
+
+@keyframes playfulBounce {
+
+  0% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-7px);
+  }
+
+  70% {
+    transform: translateY(2px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+
+}
+
+
+/* =========================================================
+   CLOUD STYLE
+   Works with pseudo-elements/decorative elements
+========================================================= */
+
+.cloud {
+
+  position: absolute;
+
+  width: 120px;
+  height: 40px;
+
+  background: white;
+
+  border-radius: 50px;
+
+  opacity: 0.85;
+
+  filter:
+    drop-shadow(
+      0 8px 10px rgba(50, 100, 120, 0.12)
+    );
+
+  animation:
+    cloudMove 22s linear infinite;
+
+}
+
+
+.cloud::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 55px;
+  height: 55px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  left: 20px;
+  bottom: 5px;
+
+}
+
+
+.cloud::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 70px;
+  height: 70px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  right: 15px;
+  bottom: 2px;
+
+}
+
+
+@keyframes cloudMove {
+
+  from {
+    transform: translateX(-180px);
+  }
+
+  to {
+    transform: translateX(calc(100vw + 180px));
+  }
+
+}
+
+
+/* =========================================================
+   PAGE ENTRY
+========================================================= */
+
+@keyframes pageEnter {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(25px)
+      scale(0.98);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+body {
+  animation: pageEnter 0.7s ease both;
+}
+
+
+/* =========================================================
+   MOBILE BASE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  section::before {
+    width: 220px;
+    height: 220px;
+  }
+
+  section::after {
+    width: 180px;
+    height: 180px;
+  }
+
+}
+/* =========================================================
+   SAFETYATRA
+   PART 2 / 15
+   CRAZY CARTOON NAVBAR 🧭
+========================================================= */
+
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+
+.navbar {
+
+  position: fixed;
+
+  top: 18px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: min(1180px, 92%);
+
+  height: 72px;
+
+  z-index: 9999;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 22px;
+
+  border-radius: 24px;
+
+  background:
+    rgba(255, 255, 255, 0.88);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border:
+    3px solid rgba(18, 61, 50, 0.08);
+
+  box-shadow:
+    0 14px 35px rgba(18, 61, 50, 0.16);
+
+  transition:
+    0.3s ease;
+
+}
+
+
+/* =========================================================
+   NAVBAR HOVER
+========================================================= */
+
+.navbar:hover {
+
+  box-shadow:
+    0 18px 45px rgba(18, 61, 50, 0.22);
+
+}
+
+
+/* =========================================================
+   LOGO AREA
+========================================================= */
+
+.navbar-logo {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  position: relative;
+
+  font-family: "Fredoka", sans-serif;
+
+  font-size: 1.65rem;
+
+  font-weight: 800;
+
+  color: var(--dark-green);
+
+  white-space: nowrap;
+
+}
+
+
+/* =========================================================
+   LOGO DECORATION
+========================================================= */
+
+.navbar-logo::before {
+
+  content: "🚌";
+
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--yellow),
+      var(--lime)
+    );
+
+  font-size: 23px;
+
+  box-shadow:
+    0 6px 14px rgba(18, 61, 50, 0.12);
+
+  animation:
+    playfulBounce 3s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   LOGO TEXT
+========================================================= */
+
+.navbar-logo span {
+
+  color: var(--green);
+
+}
+
+
+.navbar-logo strong {
+
+  color: var(--dark-green);
+
+}
+
+
+/* =========================================================
+   NAVIGATION LINKS
+========================================================= */
+
+.navbar-links {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  list-style: none;
+
+}
+
+
+/* =========================================================
+   NAV LINK
+========================================================= */
+
+.navbar-links a {
+
+  position: relative;
+
+  padding: 10px 14px;
+
+  border-radius: 13px;
+
+  font-size: 0.92rem;
+
+  font-weight: 700;
+
+  color: var(--dark-green);
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+
+}
+
+
+/* =========================================================
+   LINK HOVER
+========================================================= */
+
+.navbar-links a:hover {
+
+  background:
+    var(--lime);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-3px)
+    rotate(-1deg);
+
+}
+
+
+/* =========================================================
+   LITTLE ROAD-LINE UNDER LINK
+========================================================= */
+
+.navbar-links a::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: 14px;
+  right: 14px;
+
+  bottom: 5px;
+
+  height: 3px;
+
+  border-radius: 10px;
+
+  background:
+    var(--coral);
+
+  transform:
+    scaleX(0);
+
+  transform-origin:
+    center;
+
+  transition:
+    transform 0.25s ease;
+
+}
+
+
+.navbar-links a:hover::after {
+
+  transform:
+    scaleX(1);
+
+}
+
+
+/* =========================================================
+   ACTIVE LINK
+========================================================= */
+
+.navbar-links a.active {
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  box-shadow:
+    0 5px 12px rgba(255, 216, 77, 0.3);
+
+}
+
+
+/* =========================================================
+   LOGIN / SIGNUP BUTTON AREA
+========================================================= */
+
+.navbar-buttons {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.navbar-buttons .login-btn {
+
+  padding: 10px 17px;
+
+  border-radius: 13px;
+
+  background:
+    transparent;
+
+  color:
+    var(--dark-green);
+
+  font-weight: 700;
+
+  font-size: 0.9rem;
+
+}
+
+
+.navbar-buttons .login-btn:hover {
+
+  background:
+    rgba(121, 217, 75, 0.15);
+
+}
+
+
+/* =========================================================
+   SIGNUP BUTTON
+========================================================= */
+
+.navbar-buttons .signup-btn {
+
+  padding: 11px 19px;
+
+  border-radius: 14px;
+
+  background:
+    var(--green);
+
+  color:
+    white;
+
+  font-weight: 800;
+
+  font-size: 0.9rem;
+
+  box-shadow:
+    0 7px 16px rgba(121, 217, 75, 0.3);
+
+}
+
+
+.navbar-buttons .signup-btn:hover {
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  box-shadow:
+    0 10px 22px rgba(18, 61, 50, 0.25);
+
+}
+
+
+/* =========================================================
+   MOBILE MENU BUTTON
+========================================================= */
+
+.menu-btn {
+
+  display: none;
+
+  width: 45px;
+  height: 45px;
+
+  border-radius: 14px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  font-size: 1.25rem;
+
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+/* =========================================================
+   NAVBAR LITTLE DECORATION
+========================================================= */
+
+.navbar::after {
+
+  content: "✦";
+
+  position: absolute;
+
+  right: -10px;
+  top: -12px;
+
+  width: 27px;
+  height: 27px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  font-size: 13px;
+
+  transform:
+    rotate(15deg);
+
+  box-shadow:
+    0 5px 12px rgba(255, 127, 168, 0.25);
+
+}
+
+
+/* =========================================================
+   NAVBAR RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .navbar {
+
+    width: 94%;
+
+  }
+
+  .navbar-links {
+
+    gap: 0;
+
+  }
+
+  .navbar-links a {
+
+    padding:
+      9px 9px;
+
+    font-size:
+      0.82rem;
+
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 780px) {
+
+  .navbar {
+
+    height: 65px;
+
+    padding:
+      0 14px;
+
+  }
+
+  .navbar-logo {
+
+    font-size:
+      1.35rem;
+
+  }
+
+  .navbar-logo::before {
+
+    width: 38px;
+    height: 38px;
+
+    font-size:
+      20px;
+
+  }
+
+  .navbar-links {
+
+    display:
+      none;
+
+  }
+
+  .navbar-buttons {
+
+    display:
+      none;
+
+  }
+
+  .menu-btn {
+
+    display:
+      flex;
+
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 420px) {
+
+  .navbar {
+
+    top: 10px;
+
+    width: 94%;
+
+    border-radius:
+      19px;
+
+  }
+
+  .navbar-logo {
+
+    font-size:
+      1.2rem;
+
+  }
+
+  .navbar-logo::before {
+
+    width: 35px;
+    height: 35px;
+
+    border-radius:
+      11px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 3 / 15
+   HERO — CARTOON TRAVEL WORLD 🛣️🌈
+========================================================= */
+
+
+/* =========================================================
+   HERO MAIN
+========================================================= */
+
+.hero {
+
+  min-height: 820px;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding:
+    140px 6% 190px;
+
+  overflow: hidden;
+
+  isolation: isolate;
+
+  background:
+    linear-gradient(
+      180deg,
+      #69d8ff 0%,
+      #91e5ff 42%,
+      #c9f4c1 75%,
+      #8bd66b 100%
+    );
+
+}
+
+
+/* =========================================================
+   SUN
+========================================================= */
+
+.hero::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 150px;
+  height: 150px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      #fff4a3 0%,
+      #ffd84d 55%,
+      #ffb83d 100%
+    );
+
+  top: 115px;
+  right: 10%;
+
+  box-shadow:
+    0 0 0 18px rgba(255, 216, 77, 0.12),
+    0 0 70px rgba(255, 216, 77, 0.55);
+
+  animation:
+    sunFloat 5s ease-in-out infinite;
+
+  z-index: -2;
+
+}
+
+
+@keyframes sunFloat {
+
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translateY(-12px)
+      scale(1.04);
+  }
+
+}
+
+
+/* =========================================================
+   HERO SKY DECORATION
+========================================================= */
+
+.hero::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: -10%;
+
+  bottom: 145px;
+
+  width: 120%;
+
+  height: 220px;
+
+  background:
+    #8bd66b;
+
+  border-radius:
+    50% 50% 0 0;
+
+  z-index: -1;
+
+}
+
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.hero-content {
+
+  width:
+    min(1150px, 100%);
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 0.9fr;
+
+  align-items:
+    center;
+
+  gap:
+    55px;
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+}
+
+
+/* =========================================================
+   HERO TEXT
+========================================================= */
+
+.hero-text {
+
+  max-width:
+    600px;
+
+  animation:
+    heroTextEnter 0.9s ease both;
+
+}
+
+
+@keyframes heroTextEnter {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateX(-40px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateX(0);
+
+  }
+
+}
+
+
+/* =========================================================
+   LITTLE LABEL
+========================================================= */
+
+.hero-text::before {
+
+  content:
+    "✦ YOUR JOURNEY STARTS HERE ✦";
+
+  display:
+    inline-block;
+
+  padding:
+    8px 16px;
+
+  margin-bottom:
+    18px;
+
+  border-radius:
+    50px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.78rem;
+
+  font-weight:
+    800;
+
+  letter-spacing:
+    1px;
+
+  transform:
+    rotate(-2deg);
+
+  box-shadow:
+    0 7px 0 rgba(18, 61, 50, 0.12);
+
+}
+
+
+/* =========================================================
+   HERO TITLE
+========================================================= */
+
+.hero h1 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(3.2rem, 6vw, 6rem);
+
+  line-height:
+    0.95;
+
+  font-weight:
+    700;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    24px;
+
+  letter-spacing:
+    -2px;
+
+}
+
+
+/* =========================================================
+   HERO TITLE HIGHLIGHT
+========================================================= */
+
+.hero h1 span {
+
+  position:
+    relative;
+
+  display:
+    inline-block;
+
+  color:
+    #ffffff;
+
+  text-shadow:
+    4px 5px 0 var(--dark-green);
+
+}
+
+
+.hero h1 span::after {
+
+  content: "";
+
+  position:
+    absolute;
+
+  left:
+    2px;
+
+  right:
+    2px;
+
+  bottom:
+    -7px;
+
+  height:
+    9px;
+
+  border-radius:
+    20px;
+
+  background:
+    var(--coral);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+/* =========================================================
+   HERO PARAGRAPH
+========================================================= */
+
+.hero p {
+
+  max-width:
+    560px;
+
+  font-size:
+    1.15rem;
+
+  line-height:
+    1.7;
+
+  color:
+    var(--dark-green);
+
+  opacity:
+    0.85;
+
+  margin-bottom:
+    30px;
+
+}
+
+
+/* =========================================================
+   HERO BUTTONS
+========================================================= */
+
+.hero-buttons {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    14px;
+
+  flex-wrap:
+    wrap;
+
+}
+
+
+/* =========================================================
+   PRIMARY HERO BUTTON
+========================================================= */
+
+.hero button {
+
+  min-width:
+    160px;
+
+  padding:
+    15px 24px;
+
+  border-radius:
+    18px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1rem;
+
+  font-weight:
+    800;
+
+  box-shadow:
+    0 8px 0 #061c18,
+    0 15px 30px rgba(8, 43, 37, 0.22);
+
+  transition:
+    0.25s ease;
+
+}
+
+
+.hero button:hover {
+
+  transform:
+    translateY(-5px)
+    rotate(-1deg);
+
+  box-shadow:
+    0 12px 0 #061c18,
+    0 20px 35px rgba(8, 43, 37, 0.25);
+
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+========================================================= */
+
+.hero button.secondary {
+
+  background:
+    var(--white);
+
+  color:
+    var(--dark-green);
+
+  box-shadow:
+    0 8px 0 rgba(18, 61, 50, 0.15),
+    0 15px 30px rgba(8, 43, 37, 0.12);
+
+}
+
+
+.hero button.secondary:hover {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+}
+
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.hero-image {
+
+  position:
+    relative;
+
+  min-height:
+    430px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  animation:
+    visualFloat 5s ease-in-out infinite;
+
+}
+
+
+@keyframes visualFloat {
+
+  0%,
+  100% {
+    transform:
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      translateY(-12px);
+  }
+
+}
+
+
+/* =========================================================
+   HERO IMAGE CARD
+========================================================= */
+
+.hero-image::before {
+
+  content: "";
+
+  position:
+    absolute;
+
+  width:
+    390px;
+
+  height:
+    390px;
+
+  border-radius:
+    45% 55% 60% 40%;
+
+  background:
+    var(--yellow);
+
+  opacity:
+    0.85;
+
+  transform:
+    rotate(-8deg);
+
+  z-index:
+    -1;
+
+  box-shadow:
+    15px 18px 0 rgba(18, 61, 50, 0.08);
+
+}
+
+
+/* =========================================================
+   HERO IMAGE
+========================================================= */
+
+.hero-image img {
+
+  width:
+    min(450px, 90%);
+
+  max-height:
+    390px;
+
+  object-fit:
+    contain;
+
+  filter:
+    drop-shadow(
+      0 25px 20px
+      rgba(18, 61, 50, 0.22)
+    );
+
+  animation:
+    imageBounce 4s ease-in-out infinite;
+
+}
+
+
+@keyframes imageBounce {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-9px)
+      rotate(1deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING CODE CARD
+========================================================= */
+
+.hero-image::after {
+
+  content:
+    "{ safe: true }";
+
+  position:
+    absolute;
+
+  right:
+    5px;
+
+  bottom:
+    35px;
+
+  padding:
+    12px 18px;
+
+  border-radius:
+    15px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--lime);
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.85rem;
+
+  font-weight:
+    700;
+
+  box-shadow:
+    6px 7px 0
+    rgba(255, 127, 168, 0.65);
+
+  animation:
+    codeFloat 3.5s ease-in-out infinite;
+
+}
+
+
+@keyframes codeFloat {
+
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      rotate(2deg);
+  }
+
+  50% {
+    transform:
+      translateY(-14px)
+      rotate(-2deg);
+  }
+
+}
+
+
+/* =========================================================
+   CARTOON GRASS LAYER
+========================================================= */
+
+.hero-content::after {
+
+  content:
+    "🌱   🌱       🌿        🌱     🌿       🌱";
+
+  position:
+    absolute;
+
+  left:
+    50%;
+
+  bottom:
+    -110px;
+
+  transform:
+    translateX(-50%);
+
+  width:
+    100vw;
+
+  text-align:
+    center;
+
+  font-size:
+    30px;
+
+  letter-spacing:
+    35px;
+
+  white-space:
+    nowrap;
+
+  pointer-events:
+    none;
+
+}
+
+
+/* =========================================================
+   HERO RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .hero {
+
+    min-height:
+      auto;
+
+    padding:
+      130px 5% 220px;
+
+  }
+
+  .hero-content {
+
+    grid-template-columns:
+      1fr;
+
+    text-align:
+      center;
+
+  }
+
+  .hero-text {
+
+    margin:
+      0 auto;
+
+  }
+
+  .hero p {
+
+    margin-left:
+      auto;
+
+    margin-right:
+      auto;
+
+  }
+
+  .hero-buttons {
+
+    justify-content:
+      center;
+
+  }
+
+  .hero-image {
+
+    min-height:
+      340px;
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .hero {
+
+    padding:
+      110px 20px 190px;
+
+  }
+
+  .hero h1 {
+
+    font-size:
+      3rem;
+
+  }
+
+  .hero-text::before {
+
+    font-size:
+      0.68rem;
+
+  }
+
+  .hero-image::before {
+
+    width:
+      280px;
+
+    height:
+      280px;
+
+  }
+
+  .hero-image img {
+
+    width:
+      90%;
+
+  }
+
+  .hero-image::after {
+
+    right:
+      0;
+
+    bottom:
+      15px;
+
+    font-size:
+      0.72rem;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 4 / 15
+   🛣️ CARTOON ROAD + TRAVEL LANDSCAPE
+========================================================= */
+
+
+/* =========================================================
+   ROAD BASE
+========================================================= */
+
+.hero {
+
+  /* keep the road behind everything */
+  isolation: isolate;
+
+}
+
+
+/* =========================================================
+   BIG ROAD
+========================================================= */
+
+.hero-content::before {
+
+  content: "";
+
+  position: absolute;
+
+  z-index: -1;
+
+  left: 50%;
+
+  bottom: -165px;
+
+  transform:
+    translateX(-50%)
+    perspective(500px)
+    rotateX(8deg);
+
+  width: 125vw;
+
+  height: 270px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #3f464b 0%,
+      #30363b 60%,
+      #272d31 100%
+    );
+
+  border-radius:
+    50% 50% 0 0;
+
+  box-shadow:
+    0 -8px 0 #1e2924,
+    0 -18px 0 rgba(121, 217, 75, 0.35);
+
+}
+
+
+/* =========================================================
+   ROAD YELLOW EDGE LINES
+========================================================= */
+
+.hero-content::before {
+
+  border-top:
+    7px solid var(--yellow);
+
+}
+
+
+/* =========================================================
+   ROAD CENTER DASHES
+========================================================= */
+
+.hero::after {
+
+  content: "";
+
+  position: absolute;
+
+  z-index: 0;
+
+  left: 50%;
+
+  bottom: -90px;
+
+  transform:
+    translateX(-50%)
+    rotate(0deg);
+
+  width: 100%;
+
+  height: 12px;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 45px,
+      var(--yellow) 45px 85px,
+      transparent 85px 125px
+    );
+
+  border-radius: 20px;
+
+  animation:
+    roadMove 1.3s linear infinite;
+
+  pointer-events: none;
+
+}
+
+
+/* =========================================================
+   MOVING ROAD EFFECT
+========================================================= */
+
+@keyframes roadMove {
+
+  from {
+
+    background-position:
+      0 0;
+
+  }
+
+  to {
+
+    background-position:
+      -125px 0;
+
+  }
+
+}
+
+
+/* =========================================================
+   ROAD SIDE GRASS
+========================================================= */
+
+.hero::before {
+
+  content:
+    "🌱   🌿    🌱      🌿   🌱     🌿      🌱";
+
+  position: absolute;
+
+  z-index: 1;
+
+  left: 50%;
+
+  bottom: 20px;
+
+  transform:
+    translateX(-50%);
+
+  width: 120%;
+
+  height: 70px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 30px;
+
+  letter-spacing: 18px;
+
+  white-space: nowrap;
+
+  pointer-events: none;
+
+  animation:
+    grassWiggle 4s ease-in-out infinite;
+
+}
+
+
+@keyframes grassWiggle {
+
+  0%,
+  100% {
+    transform:
+      translateX(-50%)
+      rotate(0deg);
+  }
+
+  50% {
+    transform:
+      translateX(-50%)
+      rotate(1deg);
+  }
+
+}
+
+
+/* =========================================================
+   ROAD SIGN
+========================================================= */
+
+.hero-text::after {
+
+  content:
+    "⚠  SAFE ROUTE";
+
+  position: absolute;
+
+  right: -100px;
+
+  bottom: -180px;
+
+  z-index: 10;
+
+  padding:
+    10px 16px;
+
+  border-radius:
+    12px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  border:
+    4px solid var(--dark-green);
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    0.8rem;
+
+  font-weight:
+    800;
+
+  transform:
+    rotate(4deg);
+
+  box-shadow:
+    6px 7px 0 var(--dark-green);
+
+  animation:
+    signBounce 3s ease-in-out infinite;
+
+}
+
+
+@keyframes signBounce {
+
+  0%,
+  100% {
+    transform:
+      rotate(4deg)
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      rotate(2deg)
+      translateY(-8px);
+  }
+
+}
+
+
+/* =========================================================
+   ROAD DOTS / LANE LIGHTS
+========================================================= */
+
+.hero-image {
+
+  position: relative;
+
+}
+
+
+.hero-image .road-dot {
+
+  position: absolute;
+
+  width: 14px;
+
+  height: 14px;
+
+  border-radius: 50%;
+
+  background:
+    var(--yellow);
+
+}
+
+
+/* =========================================================
+   LITTLE TRAVEL BADGE
+========================================================= */
+
+.hero-image img {
+
+  position: relative;
+
+  z-index: 4;
+
+}
+
+
+/* =========================================================
+   CARTOON ROAD SHADOW
+========================================================= */
+
+.hero-image {
+
+  filter:
+    drop-shadow(
+      0 20px 20px
+      rgba(18, 61, 50, 0.12)
+    );
+
+}
+
+
+/* =========================================================
+   EXTRA LANDSCAPE HILLS
+========================================================= */
+
+.hero {
+
+  background-image:
+
+    radial-gradient(
+      ellipse at 15% 78%,
+      #72c95b 0 14%,
+      transparent 15%
+    ),
+
+    radial-gradient(
+      ellipse at 85% 75%,
+      #68be55 0 17%,
+      transparent 18%
+    ),
+
+    radial-gradient(
+      ellipse at 50% 85%,
+      #83d966 0 25%,
+      transparent 26%
+    );
+
+}
+
+
+/* =========================================================
+   LITTLE FLOATING TRAVEL ELEMENTS
+========================================================= */
+
+.hero-text {
+
+  position: relative;
+
+}
+
+
+.hero-text::after {
+
+  pointer-events: none;
+
+}
+
+
+/* =========================================================
+   FLOATING SPARKLES
+========================================================= */
+
+.hero-content {
+
+  position: relative;
+
+}
+
+
+.hero-content::marker {
+  display: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE ROAD
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .hero-content::before {
+
+    bottom:
+      -150px;
+
+    width:
+      180vw;
+
+    height:
+      250px;
+
+  }
+
+  .hero::after {
+
+    bottom:
+      -70px;
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .hero {
+
+    overflow:
+      hidden;
+
+  }
+
+  .hero-content::before {
+
+    bottom:
+      -120px;
+
+    width:
+      230vw;
+
+    height:
+      210px;
+
+  }
+
+  .hero::after {
+
+    bottom:
+      -50px;
+
+    height:
+      8px;
+
+  }
+
+  .hero-text::after {
+
+    right:
+      0;
+
+    bottom:
+      -130px;
+
+  }
+
+}
+/* =========================================================
+   SAFETYATRA
+   PART 5 / 15
+   🚌 CARTOON VEHICLE + ROAD MOTION
+========================================================= */
+
+
+/* =========================================================
+   VEHICLE CONTAINER
+   Using the existing hero visual area
+========================================================= */
+
+.hero-image {
+
+  position: relative;
+
+}
+
+
+/* =========================================================
+   CARTOON VEHICLE BODY
+========================================================= */
+
+.hero-image::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 190px;
+  height: 82px;
+
+  left: 50%;
+  bottom: 45px;
+
+  transform: translateX(-50%);
+
+  z-index: 7;
+
+  border-radius:
+    35px 45px 18px 18px;
+
+  background:
+    linear-gradient(
+      180deg,
+      var(--yellow) 0%,
+      #ffc83d 100%
+    );
+
+  border:
+    5px solid var(--dark-green);
+
+  box-shadow:
+    8px 10px 0 rgba(18, 61, 50, 0.2);
+
+  animation:
+    vehicleDrive 3s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   VEHICLE WINDOW
+========================================================= */
+
+.hero-image::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 75px;
+  height: 34px;
+
+  left: calc(50% - 62px);
+  bottom: 82px;
+
+  z-index: 8;
+
+  border-radius:
+    14px 18px 5px 5px;
+
+  background:
+    var(--sky);
+
+  border:
+    4px solid var(--dark-green);
+
+  box-shadow:
+    inset 5px 4px 0 rgba(255,255,255,0.35);
+
+  animation:
+    vehicleDrive 3s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   VEHICLE MOVEMENT
+========================================================= */
+
+@keyframes vehicleDrive {
+
+  0% {
+
+    transform:
+      translateX(-50%)
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+  25% {
+
+    transform:
+      translateX(-50%)
+      translateY(-3px)
+      rotate(-1deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(-50%)
+      translateY(1px)
+      rotate(1deg);
+
+  }
+
+  75% {
+
+    transform:
+      translateX(-50%)
+      translateY(-3px)
+      rotate(-1deg);
+
+  }
+
+  100% {
+
+    transform:
+      translateX(-50%)
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   VEHICLE WHEELS
+========================================================= */
+
+/*
+   Wheel illusion using box-shadow.
+*/
+
+.hero-image {
+
+  --wheel:
+    radial-gradient(
+      circle,
+      #1b2524 0 42%,
+      #59615f 43% 58%,
+      #1b2524 59% 100%
+    );
+
+}
+
+
+/* =========================================================
+   VEHICLE LIGHTS
+========================================================= */
+
+.hero-image img {
+
+  position: relative;
+
+}
+
+
+/* =========================================================
+   ROAD MOTION LINES
+========================================================= */
+
+.hero-image {
+
+  overflow:
+    visible;
+
+}
+
+
+/* =========================================================
+   SPEED LINES
+========================================================= */
+
+.hero-image img::after {
+
+  content: "";
+
+}
+
+
+/* =========================================================
+   FLOATING TRAVEL EMOJIS
+========================================================= */
+
+.hero-content {
+
+  position: relative;
+
+}
+
+
+/* =========================================================
+   TRAVEL BADGES
+========================================================= */
+
+.hero-content::after {
+
+  content:
+    "✈     📍     🧳     🗺";
+
+  position: absolute;
+
+  left: 50%;
+
+  bottom: -65px;
+
+  transform:
+    translateX(-50%);
+
+  width:
+    90%;
+
+  text-align:
+    center;
+
+  font-size:
+    25px;
+
+  letter-spacing:
+    55px;
+
+  white-space:
+    nowrap;
+
+  z-index:
+    12;
+
+  pointer-events:
+    none;
+
+  animation:
+    travelFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes travelFloat {
+
+  0% {
+
+    transform:
+      translateX(-50%)
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(-50%)
+      translateY(-10px);
+
+  }
+
+  100% {
+
+    transform:
+      translateX(-50%)
+      translateY(0);
+
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING CODE CHIP
+========================================================= */
+
+.hero-text {
+
+  position: relative;
+
+}
+
+
+/* Small code decoration */
+
+.hero-text::before {
+
+  content:
+    "🚦  if (danger)  →  SOS();";
+
+  font-family:
+    monospace;
+
+  letter-spacing:
+    0;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--lime);
+
+  border:
+    3px solid var(--lime);
+
+  box-shadow:
+    5px 6px 0 var(--pink);
+
+  animation:
+    codeWiggle 4s ease-in-out infinite;
+
+}
+
+
+@keyframes codeWiggle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-2deg)
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(2deg)
+      translateY(-7px);
+
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING LOCATION CHIP
+========================================================= */
+
+.hero-image {
+
+  isolation:
+    isolate;
+
+}
+
+
+/* =========================================================
+   MOBILE VEHICLE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .hero-image::before {
+
+    width:
+      145px;
+
+    height:
+      65px;
+
+    bottom:
+      35px;
+
+    border-width:
+      4px;
+
+  }
+
+  .hero-image::after {
+
+    width:
+      58px;
+
+    height:
+      27px;
+
+    bottom:
+      67px;
+
+    left:
+      calc(50% - 48px);
+
+    border-width:
+      3px;
+
+  }
+
+  .hero-content::after {
+
+    font-size:
+      18px;
+
+    letter-spacing:
+      25px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 6 / 15
+   🌳 CARTOON LANDSCAPE
+   ☁️ CLOUDS
+   🚦 ROAD SIGNS
+   ✨ FLOATING DECORATIONS
+========================================================= */
+
+
+/* =========================================================
+   HERO SKY DOTS
+========================================================= */
+
+.hero {
+
+  position: relative;
+
+  background-color: #78dcff;
+
+  background-image:
+
+    radial-gradient(
+      circle at 8% 18%,
+      rgba(255,255,255,0.7) 0 4px,
+      transparent 5px
+    ),
+
+    radial-gradient(
+      circle at 92% 25%,
+      rgba(255,255,255,0.6) 0 5px,
+      transparent 6px
+    ),
+
+    radial-gradient(
+      circle at 75% 12%,
+      rgba(255,255,255,0.45) 0 3px,
+      transparent 4px
+    );
+
+}
+
+
+/* =========================================================
+   CLOUD 1
+========================================================= */
+
+.hero-content::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 135px;
+  height: 42px;
+
+  top: 40px;
+  left: -40px;
+
+  background: #ffffff;
+
+  border-radius: 50px;
+
+  opacity: 0.9;
+
+  z-index: -1;
+
+  box-shadow:
+
+    35px -18px 0 3px #ffffff,
+
+    78px -7px 0 0 #ffffff;
+
+  animation:
+    cloudOne 18s linear infinite;
+
+}
+
+
+@keyframes cloudOne {
+
+  0% {
+    transform:
+      translateX(-100px);
+  }
+
+  100% {
+    transform:
+      translateX(115vw);
+  }
+
+}
+
+
+/* =========================================================
+   CLOUD 2
+========================================================= */
+
+.hero-text::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 100px;
+  height: 32px;
+
+  right: -220px;
+  top: -60px;
+
+  background: white;
+
+  border-radius: 40px;
+
+  opacity: 0.75;
+
+  box-shadow:
+
+    25px -14px 0 2px white,
+
+    60px -4px 0 0 white;
+
+  animation:
+    cloudTwo 24s linear infinite;
+
+}
+
+
+@keyframes cloudTwo {
+
+  from {
+    transform:
+      translateX(0);
+  }
+
+  to {
+    transform:
+      translateX(-110vw);
+  }
+
+}
+
+
+/* =========================================================
+   DISTANT HILLS
+========================================================= */
+
+.hero {
+
+  background-image:
+
+    radial-gradient(
+      ellipse 500px 220px at 0% 88%,
+      #64c956 0%,
+      #64c956 55%,
+      transparent 56%
+    ),
+
+    radial-gradient(
+      ellipse 600px 240px at 100% 88%,
+      #58bd50 0%,
+      #58bd50 55%,
+      transparent 56%
+    ),
+
+    radial-gradient(
+      ellipse 500px 190px at 50% 100%,
+      #7bd65d 0%,
+      #7bd65d 55%,
+      transparent 56%
+    );
+
+}
+
+
+/* =========================================================
+   CARTOON TREE LEFT
+========================================================= */
+
+.hero-content::marker {
+  content: "";
+}
+
+
+.hero {
+
+  --tree-left:
+    "🌳";
+
+}
+
+
+/* =========================================================
+   DECORATIVE TREES USING BACKGROUND
+========================================================= */
+
+.hero-image {
+
+  position: relative;
+
+}
+
+
+/* Tree-like floating decoration */
+
+.hero-image {
+
+  background-image:
+
+    radial-gradient(
+      circle at 7% 72%,
+      #3c9b48 0 35px,
+      transparent 36px
+    ),
+
+    radial-gradient(
+      circle at 3% 68%,
+      #54b957 0 27px,
+      transparent 28px
+    ),
+
+    radial-gradient(
+      circle at 94% 72%,
+      #3c9b48 0 38px,
+      transparent 39px
+    ),
+
+    radial-gradient(
+      circle at 98% 68%,
+      #54b957 0 27px,
+      transparent 28px
+    );
+
+}
+
+
+/* =========================================================
+   TREE TRUNKS
+========================================================= */
+
+.hero-image {
+
+  box-shadow:
+
+    inset 0 -70px 0
+    rgba(65, 133, 54, 0.12);
+
+}
+
+
+/* =========================================================
+   FLOATING YELLOW SUN RAYS
+========================================================= */
+
+.hero-image {
+
+  --sun-ray:
+    radial-gradient(
+      circle,
+      rgba(255,216,77,0.4) 0 3px,
+      transparent 4px
+    );
+
+}
+
+
+/* =========================================================
+   ROAD SIGN STYLE
+========================================================= */
+
+.hero-text {
+
+  --sign-yellow:
+    var(--yellow);
+
+}
+
+
+/* =========================================================
+   FLOATING SIGN
+========================================================= */
+
+.hero-image img {
+
+  animation:
+    imageBounce 4s ease-in-out infinite;
+
+}
+
+
+/* =========================================================
+   DECORATIVE MINI DOTS
+========================================================= */
+
+.hero-content {
+
+  background-image:
+
+    radial-gradient(
+      circle at 3% 35%,
+      var(--pink) 0 5px,
+      transparent 6px
+    ),
+
+    radial-gradient(
+      circle at 98% 42%,
+      var(--purple) 0 5px,
+      transparent 6px
+    ),
+
+    radial-gradient(
+      circle at 48% 3%,
+      var(--yellow) 0 5px,
+      transparent 6px
+    );
+
+}
+
+
+/* =========================================================
+   LITTLE FLOATING SPARKLE
+========================================================= */
+
+.hero-content {
+
+  --sparkle:
+    "✦";
+
+}
+
+
+.hero-content::after {
+
+  content:
+    "✦       •       ✦       •       ✦";
+
+  position:
+    absolute;
+
+  top:
+    90px;
+
+  right:
+    0;
+
+  color:
+    var(--yellow);
+
+  font-size:
+    20px;
+
+  letter-spacing:
+    18px;
+
+  opacity:
+    0.8;
+
+  pointer-events:
+    none;
+
+  animation:
+    sparkleFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes sparkleFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-12px)
+      rotate(8deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   CARTOON CLOUD PULSE
+========================================================= */
+
+@keyframes cloudPulse {
+
+  0%,
+  100% {
+    transform:
+      scale(1);
+  }
+
+  50% {
+    transform:
+      scale(1.04);
+  }
+
+}
+
+
+/* =========================================================
+   HERO IMAGE PLAYFUL BORDER
+========================================================= */
+
+.hero-image img {
+
+  filter:
+    drop-shadow(
+      0 18px 15px
+      rgba(18,61,50,0.18)
+    );
+
+}
+
+
+/* =========================================================
+   LANDSCAPE ANIMATION
+========================================================= */
+
+.hero {
+
+  animation:
+    landscapeBreath 7s ease-in-out infinite;
+
+}
+
+
+@keyframes landscapeBreath {
+
+  0%,
+  100% {
+    background-position:
+      0 0,
+      0 0,
+      0 0;
+  }
+
+  50% {
+    background-position:
+      10px 0,
+      -10px 0,
+      5px 0;
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE LANDSCAPE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .hero-content::before {
+
+    width:
+      90px;
+
+    height:
+      30px;
+
+  }
+
+  .hero-text::after {
+
+    display:
+      none;
+
+  }
+
+  .hero-content::after {
+
+    font-size:
+      14px;
+
+    letter-spacing:
+      10px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 7 / 15
+   🚏 STATS — TRAVEL CHECKPOINTS
+========================================================= */
+
+
+/* =========================================================
+   STATS SECTION
+========================================================= */
+
+.stats {
+
+  position: relative;
+
+  width: 100%;
+
+  padding: 85px 6% 95px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #7bd45d 0%,
+      #9be66f 100%
+    );
+
+  overflow: hidden;
+
+}
+
+
+/* =========================================================
+   TOP CARTOON WAVE
+========================================================= */
+
+.stats::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: -55px;
+  left: -5%;
+
+  width: 110%;
+  height: 100px;
+
+  background:
+    #c9f4c1;
+
+  border-radius:
+    50%;
+
+}
+
+
+/* =========================================================
+   BOTTOM CARTOON WAVE
+========================================================= */
+
+.stats::after {
+
+  content: "";
+
+  position: absolute;
+
+  bottom: -70px;
+  left: -5%;
+
+  width: 110%;
+  height: 120px;
+
+  background:
+    #65c955;
+
+  border-radius:
+    50%;
+
+}
+
+
+/* =========================================================
+   STATS CONTAINER
+========================================================= */
+
+.stats-container {
+
+  position: relative;
+
+  z-index: 5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap:
+    24px;
+
+}
+
+
+/* =========================================================
+   STAT CARD
+========================================================= */
+
+.stat-card {
+
+  position:
+    relative;
+
+  min-height:
+    190px;
+
+  padding:
+    28px 20px;
+
+  border-radius:
+    28px;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  text-align:
+    center;
+
+  border:
+    4px solid var(--dark-green);
+
+  box-shadow:
+    7px 8px 0 var(--dark-green);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+}
+
+
+/* =========================================================
+   CARD COLOURS
+========================================================= */
+
+.stat-card:nth-child(1) {
+
+  background:
+    var(--yellow);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.stat-card:nth-child(2) {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.stat-card:nth-child(3) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(-1deg);
+
+}
+
+
+.stat-card:nth-child(4) {
+
+  background:
+    var(--purple);
+
+  color:
+    white;
+
+  transform:
+    rotate(2deg);
+
+}
+
+
+/* =========================================================
+   HOVER
+========================================================= */
+
+.stat-card:hover {
+
+  transform:
+    translateY(-12px)
+    rotate(0deg)
+    scale(1.03);
+
+  box-shadow:
+    10px 14px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   STAT NUMBER
+========================================================= */
+
+.stat-card h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    3rem;
+
+  line-height:
+    1;
+
+  font-weight:
+    800;
+
+  margin-bottom:
+    8px;
+
+}
+
+
+/* =========================================================
+   STAT LABEL
+========================================================= */
+
+.stat-card p {
+
+  font-size:
+    1rem;
+
+  font-weight:
+    700;
+
+  line-height:
+    1.3;
+
+}
+
+
+/* =========================================================
+   STAT ICON
+========================================================= */
+
+.stat-icon {
+
+  width:
+    48px;
+
+  height:
+    48px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    50%;
+
+  background:
+    white;
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1.3rem;
+
+  margin-bottom:
+    12px;
+
+  box-shadow:
+    4px 4px 0 rgba(18,61,50,0.2);
+
+}
+
+
+/* =========================================================
+   CHECKPOINT DOT
+========================================================= */
+
+.stat-card::before {
+
+  content:
+    "✦";
+
+  position:
+    absolute;
+
+  top:
+    12px;
+
+  right:
+    15px;
+
+  font-size:
+    20px;
+
+  opacity:
+    0.7;
+
+  animation:
+    statSparkle 2.5s ease-in-out infinite;
+
+}
+
+
+@keyframes statSparkle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(0deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(25deg)
+      scale(1.25);
+
+  }
+
+}
+
+
+/* =========================================================
+   LITTLE ROAD DOTS
+========================================================= */
+
+.stats-container::before {
+
+  content:
+    "• • • • • • • • • • • • • • •";
+
+  position:
+    absolute;
+
+  top:
+    50%;
+
+  left:
+    50%;
+
+  transform:
+    translate(-50%, -50%);
+
+  width:
+    100%;
+
+  text-align:
+    center;
+
+  color:
+    rgba(18,61,50,0.25);
+
+  letter-spacing:
+    20px;
+
+  font-size:
+    18px;
+
+  z-index:
+    -1;
+
+}
+
+
+/* =========================================================
+   STATS TITLE
+   If present
+========================================================= */
+
+.stats h1,
+.stats h2.section-title {
+
+  text-align:
+    center;
+
+  font-size:
+    2.4rem;
+
+  margin-bottom:
+    35px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .stats-container {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .stats {
+
+    padding:
+      65px 20px 80px;
+
+  }
+
+  .stats-container {
+
+    grid-template-columns:
+      1fr;
+
+    gap:
+      22px;
+
+  }
+
+  .stat-card {
+
+    min-height:
+      160px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 8 / 15
+   🛣️ BANNER — CARTOON TRAVEL BILLBOARD
+========================================================= */
+
+
+/* =========================================================
+   BANNER
+========================================================= */
+
+.banner {
+
+  position: relative;
+
+  width: min(1120px, 90%);
+
+  min-height: 260px;
+
+  margin: 80px auto;
+
+  padding: 45px 55px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 30px;
+
+  overflow: hidden;
+
+  border-radius: 38px;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--yellow) 0%,
+      #ffd95d 45%,
+      var(--orange) 100%
+    );
+
+  border:
+    5px solid var(--dark-green);
+
+  box-shadow:
+    10px 12px 0 var(--dark-green),
+    0 25px 45px rgba(18,61,50,0.16);
+
+  transform:
+    rotate(-0.8deg);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+
+}
+
+
+.banner:hover {
+
+  transform:
+    rotate(0deg)
+    translateY(-8px);
+
+  box-shadow:
+    13px 17px 0 var(--dark-green),
+    0 30px 55px rgba(18,61,50,0.20);
+
+}
+
+
+/* =========================================================
+   BILLBOARD TOP STRIPE
+========================================================= */
+
+.banner::before {
+
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  top: 0;
+
+  width: 100%;
+  height: 13px;
+
+  background:
+    repeating-linear-gradient(
+      135deg,
+      var(--dark-green) 0 18px,
+      var(--yellow) 18px 36px
+    );
+
+}
+
+
+/* =========================================================
+   DECORATIVE CIRCLE
+========================================================= */
+
+.banner::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 220px;
+  height: 220px;
+
+  border-radius: 50%;
+
+  right: -75px;
+  bottom: -90px;
+
+  background:
+    var(--pink);
+
+  opacity: 0.45;
+
+  animation:
+    bannerBlob 5s ease-in-out infinite;
+
+}
+
+
+@keyframes bannerBlob {
+
+  0%,
+  100% {
+    transform:
+      scale(1);
+  }
+
+  50% {
+    transform:
+      scale(1.15);
+  }
+
+}
+
+
+/* =========================================================
+   BANNER CONTENT
+========================================================= */
+
+.banner-content {
+
+  position: relative;
+
+  z-index: 5;
+
+  max-width: 650px;
+
+}
+
+
+/* =========================================================
+   BANNER TITLE
+========================================================= */
+
+.banner h1,
+.banner h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2rem, 4vw, 3.4rem);
+
+  line-height:
+    1;
+
+  font-weight:
+    800;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    15px;
+
+}
+
+
+/* =========================================================
+   BANNER TEXT
+========================================================= */
+
+.banner p {
+
+  font-size:
+    1.05rem;
+
+  line-height:
+    1.6;
+
+  color:
+    var(--dark-green);
+
+  max-width:
+    560px;
+
+  margin-bottom:
+    22px;
+
+}
+
+
+/* =========================================================
+   BANNER BUTTON
+========================================================= */
+
+.banner button {
+
+  padding:
+    14px 23px;
+
+  border-radius:
+    16px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--lime);
+
+  font-size:
+    0.95rem;
+
+  font-weight:
+    800;
+
+  box-shadow:
+    0 6px 0 #061c18;
+
+}
+
+
+.banner button:hover {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  box-shadow:
+    0 8px 0 #b84d70;
+
+}
+
+
+/* =========================================================
+   BILLBOARD ICON / IMAGE
+========================================================= */
+
+.banner-image {
+
+  position:
+    relative;
+
+  z-index:
+    4;
+
+  width:
+    230px;
+
+  height:
+    180px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  font-size:
+    90px;
+
+  animation:
+    bannerVehicle 3s ease-in-out infinite;
+
+}
+
+
+@keyframes bannerVehicle {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(2deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-12px)
+      rotate(-3deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   IF BANNER HAS AN IMAGE
+========================================================= */
+
+.banner img {
+
+  width:
+    210px;
+
+  max-height:
+    170px;
+
+  object-fit:
+    contain;
+
+  filter:
+    drop-shadow(
+      0 12px 8px
+      rgba(18,61,50,0.2)
+    );
+
+  animation:
+    bannerImageFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes bannerImageFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-10px)
+      rotate(2deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   DECORATIVE CODE TAG
+========================================================= */
+
+.banner-content::before {
+
+  content:
+    "route = SAFE;";
+
+  display:
+    inline-block;
+
+  margin-bottom:
+    12px;
+
+  padding:
+    6px 12px;
+
+  border-radius:
+    10px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--lime);
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.75rem;
+
+  font-weight:
+    700;
+
+  transform:
+    rotate(-2deg);
+
+  box-shadow:
+    4px 4px 0 var(--pink);
+
+}
+
+
+/* =========================================================
+   FLOATING DOTS
+========================================================= */
+
+.banner-content::after {
+
+  content:
+    "✦   •   ✦   •   ✦";
+
+  position:
+    absolute;
+
+  right:
+    -180px;
+
+  top:
+    5px;
+
+  color:
+    var(--pink);
+
+  font-size:
+    20px;
+
+  letter-spacing:
+    8px;
+
+  animation:
+    bannerStars 3s ease-in-out infinite;
+
+}
+
+
+@keyframes bannerStars {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-10px)
+      rotate(8deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   BANNER RESPONSIVE
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .banner {
+
+    padding:
+      40px 30px;
+
+    flex-direction:
+      column;
+
+    text-align:
+      center;
+
+  }
+
+  .banner-content {
+
+    max-width:
+      100%;
+
+  }
+
+  .banner p {
+
+    margin-left:
+      auto;
+
+    margin-right:
+      auto;
+
+  }
+
+  .banner-image {
+
+    width:
+      180px;
+
+    height:
+      130px;
+
+  }
+
+}
+
+
+@media (max-width: 500px) {
+
+  .banner {
+
+    width:
+      90%;
+
+    min-height:
+      auto;
+
+    margin:
+      55px auto;
+
+    padding:
+      38px 22px;
+
+    border-radius:
+      28px;
+
+  }
+
+  .banner h1,
+  .banner h2 {
+
+    font-size:
+      2rem;
+
+  }
+
+  .banner p {
+
+    font-size:
+      0.9rem;
+
+  }
+
+  .banner-image {
+
+    font-size:
+      65px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 9 / 15
+   🚏 FEATURES — TRAVEL STOPS
+========================================================= */
+
+
+/* =========================================================
+   FEATURES SECTION
+========================================================= */
+
+.features {
+
+  position: relative;
+
+  width: 100%;
+
+  padding: 110px 6% 130px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      180deg,
+      #fff4b8 0%,
+      #ffe9a0 50%,
+      #ffd6a5 100%
+    );
+
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.features h1,
+.features h2 {
+
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.4rem, 5vw, 4rem);
+
+  line-height:
+    1;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    15px;
+
+}
+
+
+/* =========================================================
+   SECTION SUBTITLE
+========================================================= */
+
+.features > p {
+
+  position: relative;
+
+  z-index: 5;
+
+  max-width:
+    650px;
+
+  margin:
+    0 auto 55px;
+
+  text-align:
+    center;
+
+  font-size:
+    1.05rem;
+
+  line-height:
+    1.7;
+
+  color:
+    var(--dark-green);
+
+  opacity:
+    0.8;
+
+}
+
+
+/* =========================================================
+   FEATURES GRID
+========================================================= */
+
+.features-grid {
+
+  position: relative;
+
+  z-index: 5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap:
+    28px;
+
+}
+
+
+/* =========================================================
+   FEATURE CARD
+========================================================= */
+
+.feature-card {
+
+  position: relative;
+
+  min-height:
+    255px;
+
+  padding:
+    30px 25px;
+
+  border-radius:
+    30px;
+
+  border:
+    4px solid var(--dark-green);
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  align-items:
+    flex-start;
+
+  justify-content:
+    center;
+
+  overflow:
+    hidden;
+
+  box-shadow:
+    7px 8px 0 var(--dark-green);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+
+}
+
+
+/* =========================================================
+   DIFFERENT DESTINATION COLOURS
+========================================================= */
+
+.feature-card:nth-child(1) {
+
+  background:
+    var(--green);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.feature-card:nth-child(2) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.feature-card:nth-child(3) {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  transform:
+    rotate(-1deg);
+
+}
+
+
+.feature-card:nth-child(4) {
+
+  background:
+    var(--yellow);
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.feature-card:nth-child(5) {
+
+  background:
+    var(--purple);
+
+  color:
+    white;
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.feature-card:nth-child(6) {
+
+  background:
+    #ffb86b;
+
+  transform:
+    rotate(1deg);
+
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.feature-card:hover {
+
+  transform:
+    translateY(-14px)
+    rotate(0deg)
+    scale(1.025);
+
+  box-shadow:
+    10px 15px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   FEATURE ICON
+========================================================= */
+
+.feature-icon {
+
+  width:
+    62px;
+
+  height:
+    62px;
+
+  margin-bottom:
+    17px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    19px;
+
+  background:
+    white;
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1.65rem;
+
+  border:
+    3px solid var(--dark-green);
+
+  box-shadow:
+    4px 5px 0 rgba(18,61,50,0.18);
+
+  transition:
+    transform 0.3s ease;
+
+}
+
+
+.feature-card:hover .feature-icon {
+
+  transform:
+    rotate(-8deg)
+    scale(1.1);
+
+}
+
+
+/* =========================================================
+   FEATURE TITLE
+========================================================= */
+
+.feature-card h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.45rem;
+
+  line-height:
+    1.1;
+
+  margin-bottom:
+    10px;
+
+  color:
+    inherit;
+
+}
+
+
+/* =========================================================
+   FEATURE DESCRIPTION
+========================================================= */
+
+.feature-card p {
+
+  font-size:
+    0.94rem;
+
+  line-height:
+    1.55;
+
+  color:
+    inherit;
+
+  opacity:
+    0.85;
+
+}
+
+
+/* =========================================================
+   DESTINATION NUMBER
+========================================================= */
+
+.feature-card::before {
+
+  content:
+    "01";
+
+  position:
+    absolute;
+
+  top:
+    15px;
+
+  right:
+    18px;
+
+  width:
+    35px;
+
+  height:
+    35px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    50%;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.7rem;
+
+  font-weight:
+    900;
+
+}
+
+
+/* Different numbers */
+
+.feature-card:nth-child(2)::before {
+  content: "02";
+}
+
+.feature-card:nth-child(3)::before {
+  content: "03";
+}
+
+.feature-card:nth-child(4)::before {
+  content: "04";
+}
+
+.feature-card:nth-child(5)::before {
+  content: "05";
+}
+
+.feature-card:nth-child(6)::before {
+  content: "06";
+}
+
+
+/* =========================================================
+   CARD DECORATIVE ROAD DOTS
+========================================================= */
+
+.feature-card::after {
+
+  content:
+    "• • • •";
+
+  position:
+    absolute;
+
+  right:
+    -5px;
+
+  bottom:
+    12px;
+
+  color:
+    rgba(18,61,50,0.18);
+
+  font-size:
+    22px;
+
+  letter-spacing:
+    7px;
+
+  transform:
+    rotate(-8deg);
+
+}
+
+
+/* =========================================================
+   FEATURE ROAD CONNECTOR
+========================================================= */
+
+.features-grid::before {
+
+  content: "";
+
+  position:
+    absolute;
+
+  left:
+    0;
+
+  right:
+    0;
+
+  top:
+    50%;
+
+  height:
+    8px;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      var(--dark-green) 0 35px,
+      transparent 35px 65px
+    );
+
+  opacity:
+    0.15;
+
+  z-index:
+    -1;
+
+}
+
+
+/* =========================================================
+   FLOATING CLOUDS
+========================================================= */
+
+.features::before {
+
+  content:
+    "☁️";
+
+  position:
+    absolute;
+
+  top:
+    50px;
+
+  left:
+    7%;
+
+  font-size:
+    70px;
+
+  opacity:
+    0.45;
+
+  animation:
+    featureCloud 7s ease-in-out infinite;
+
+}
+
+
+.features::after {
+
+  content:
+    "☁️";
+
+  position:
+    absolute;
+
+  right:
+    8%;
+
+  bottom:
+    45px;
+
+  font-size:
+    90px;
+
+  opacity:
+    0.35;
+
+  animation:
+    featureCloud 9s ease-in-out infinite reverse;
+
+}
+
+
+@keyframes featureCloud {
+
+  0%,
+  100% {
+
+    transform:
+      translateX(0)
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(25px)
+      translateY(-10px);
+
+  }
+
+}
+
+
+/* =========================================================
+   FEATURE BUTTON
+========================================================= */
+
+.feature-card button {
+
+  margin-top:
+    17px;
+
+  padding:
+    10px 16px;
+
+  border-radius:
+    12px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    0.82rem;
+
+  font-weight:
+    800;
+
+  border:
+    2px solid var(--dark-green);
+
+  transition:
+    0.25s ease;
+
+}
+
+
+.feature-card button:hover {
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateX(5px);
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 950px) {
+
+  .features-grid {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .features {
+
+    padding:
+      80px 20px 100px;
+
+  }
+
+  .features-grid {
+
+    grid-template-columns:
+      1fr;
+
+    gap:
+      25px;
+
+  }
+
+  .feature-card {
+
+    min-height:
+      220px;
+
+  }
+
+  .features h1,
+  .features h2 {
+
+    font-size:
+      2.5rem;
+
+  }
+
+}
+/* =========================================================
+   SAFETYATRA
+   PART 10 / 15
+   🚨 EMERGENCY — SAFETY CONTROL ZONE
+========================================================= */
+
+
+/* =========================================================
+   MAIN EMERGENCY SECTION
+========================================================= */
+
+.emergency {
+
+  position: relative;
+
+  width: 100%;
+
+  padding: 115px 6% 125px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      145deg,
+      #ff718f 0%,
+      #ff8f70 45%,
+      #ffc857 100%
+    );
+
+}
+
+
+/* =========================================================
+   CARTOON BACKGROUND BLOBS
+========================================================= */
+
+.emergency::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 380px;
+  height: 380px;
+
+  top: -170px;
+  right: -120px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255,255,255,0.18);
+
+  animation:
+    emergencyBlob 6s ease-in-out infinite;
+
+}
+
+
+.emergency::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  bottom: -160px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(121,217,75,0.3);
+
+  animation:
+    emergencyBlob 8s ease-in-out infinite reverse;
+
+}
+
+
+@keyframes emergencyBlob {
+
+  0%,
+  100% {
+
+    transform:
+      scale(1)
+      rotate(0deg);
+
+  }
+
+  50% {
+
+    transform:
+      scale(1.18)
+      rotate(12deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   EMERGENCY CONTAINER
+========================================================= */
+
+.emergency-container {
+
+  position: relative;
+
+  z-index: 5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    0.9fr 1.1fr;
+
+  align-items:
+    center;
+
+  gap:
+    55px;
+
+}
+
+
+/* =========================================================
+   EMERGENCY TEXT
+========================================================= */
+
+.emergency-content {
+
+  position:
+    relative;
+
+}
+
+
+.emergency h1,
+.emergency h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.7rem);
+
+  line-height:
+    0.95;
+
+  color:
+    white;
+
+  margin-bottom:
+    20px;
+
+  text-shadow:
+    5px 6px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.emergency p {
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1.05rem;
+
+  line-height:
+    1.7;
+
+  font-weight:
+    600;
+
+  max-width:
+    530px;
+
+}
+
+
+/* =========================================================
+   EMERGENCY LABEL
+========================================================= */
+
+.emergency-content::before {
+
+  content:
+    "🚨 SAFETY FIRST";
+
+  display:
+    inline-block;
+
+  padding:
+    8px 15px;
+
+  margin-bottom:
+    18px;
+
+  border-radius:
+    50px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.78rem;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    5px 5px 0 rgba(255,255,255,0.35);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+/* =========================================================
+   EMERGENCY OPTIONS
+========================================================= */
+
+.emergency-options {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap:
+    20px;
+
+}
+
+
+/* =========================================================
+   EMERGENCY CARD
+========================================================= */
+
+.emergency-card {
+
+  position:
+    relative;
+
+  min-height:
+    175px;
+
+  padding:
+    25px;
+
+  border-radius:
+    27px;
+
+  border:
+    4px solid var(--dark-green);
+
+  background:
+    white;
+
+  box-shadow:
+    7px 8px 0 var(--dark-green);
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  justify-content:
+    center;
+
+  transition:
+    0.3s ease;
+
+}
+
+
+/* =========================================================
+   INDIVIDUAL CARD COLORS
+========================================================= */
+
+.emergency-card:nth-child(1) {
+
+  background:
+    var(--yellow);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.emergency-card:nth-child(2) {
+
+  background:
+    var(--lime);
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.emergency-card:nth-child(3) {
+
+  background:
+    #ffffff;
+
+  transform:
+    rotate(-1deg);
+
+}
+
+
+.emergency-card:nth-child(4) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(2deg);
+
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.emergency-card:hover {
+
+  transform:
+    translateY(-10px)
+    rotate(0deg)
+    scale(1.03);
+
+  box-shadow:
+    10px 13px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   EMERGENCY ICON
+========================================================= */
+
+.emergency-icon {
+
+  width:
+    52px;
+
+  height:
+    52px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    16px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1.35rem;
+
+  margin-bottom:
+    14px;
+
+  box-shadow:
+    4px 5px 0 rgba(18,61,50,0.18);
+
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.emergency-card h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.35rem;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    6px;
+
+}
+
+
+/* =========================================================
+   CARD TEXT
+========================================================= */
+
+.emergency-card p {
+
+  font-size:
+    0.86rem;
+
+  color:
+    var(--dark-green);
+
+  line-height:
+    1.45;
+
+}
+
+
+/* =========================================================
+   EMERGENCY ACTION BUTTON
+========================================================= */
+
+.emergency-card button {
+
+  margin-top:
+    15px;
+
+  width:
+    fit-content;
+
+  padding:
+    10px 17px;
+
+  border-radius:
+    13px;
+
+  background:
+    var(--coral);
+
+  color:
+    white;
+
+  font-weight:
+    800;
+
+  border:
+    3px solid var(--dark-green);
+
+  box-shadow:
+    3px 4px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.emergency-card button:hover {
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  transform:
+    translateY(-3px);
+
+}
+
+
+/* =========================================================
+   BIG SOS DECORATION
+========================================================= */
+
+.emergency-container::after {
+
+  content:
+    "SOS";
+
+  position:
+    absolute;
+
+  left:
+    -30px;
+
+  bottom:
+    -70px;
+
+  width:
+    125px;
+
+  height:
+    125px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    50%;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    2.2rem;
+
+  font-weight:
+    900;
+
+  border:
+    6px solid white;
+
+  box-shadow:
+    7px 8px 0 rgba(18,61,50,0.35);
+
+  transform:
+    rotate(-12deg);
+
+  animation:
+    sosPulse 2s ease-in-out infinite;
+
+}
+
+
+@keyframes sosPulse {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-12deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(-8deg)
+      scale(1.08);
+
+  }
+
+}
+
+
+/* =========================================================
+   EMERGENCY STRIP
+========================================================= */
+
+.emergency-options::before {
+
+  content:
+    "⚡ QUICK HELP";
+
+  grid-column:
+    1 / -1;
+
+  justify-self:
+    start;
+
+  padding:
+    7px 14px;
+
+  border-radius:
+    10px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.75rem;
+
+  font-weight:
+    900;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .emergency-container {
+
+    grid-template-columns:
+      1fr;
+
+    text-align:
+      center;
+
+  }
+
+  .emergency-content {
+
+    display:
+    flex;
+
+    flex-direction:
+    column;
+
+    align-items:
+    center;
+
+  }
+
+  .emergency p {
+
+    margin:
+      auto;
+
+  }
+
+  .emergency-options {
+
+    width:
+      min(700px, 100%);
+
+    margin:
+      auto;
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .emergency {
+
+    padding:
+      80px 20px 100px;
+
+  }
+
+  .emergency-options {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+  .emergency-card {
+
+    min-height:
+      155px;
+
+  }
+
+  .emergency h1,
+  .emergency h2 {
+
+    font-size:
+      2.8rem;
+
+  }
+
+  .emergency-container::after {
+
+    width:
+      90px;
+
+    height:
+      90px;
+
+    font-size:
+      1.6rem;
+
+    left:
+      5px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 11 / 15
+   🏁 FOOTER — JOURNEY END
+========================================================= */
+
+
+/* =========================================================
+   FOOTER MAIN
+========================================================= */
+
+.footer {
+
+  position: relative;
+
+  width: 100%;
+
+  padding:
+    95px 6% 35px;
+
+  overflow: hidden;
+
+  background:
+    var(--dark-green);
+
+  color:
+    white;
+
+}
+
+
+/* =========================================================
+   TOP ROAD STRIPE
+========================================================= */
+
+.footer::before {
+
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 12px;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      var(--yellow) 0 45px,
+      var(--pink) 45px 90px,
+      var(--lime) 90px 135px,
+      var(--sky) 135px 180px
+    );
+
+  animation:
+    footerRoad 5s linear infinite;
+
+}
+
+
+@keyframes footerRoad {
+
+  from {
+    background-position:
+      0 0;
+  }
+
+  to {
+    background-position:
+      180px 0;
+  }
+
+}
+
+
+/* =========================================================
+   FOOTER CONTAINER
+========================================================= */
+
+.footer-container {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1.5fr 1fr 1fr 1fr;
+
+  gap:
+    45px;
+
+}
+
+
+/* =========================================================
+   FOOTER BRAND
+========================================================= */
+
+.footer-brand {
+
+  max-width:
+    350px;
+
+}
+
+
+.footer-brand h2 {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    10px;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    2rem;
+
+  color:
+    var(--yellow);
+
+  margin-bottom:
+    17px;
+
+}
+
+
+.footer-brand h2::before {
+
+  content:
+    "🚌";
+
+  width:
+    45px;
+
+  height:
+    45px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    14px;
+
+  background:
+    var(--lime);
+
+  font-size:
+    23px;
+
+  animation:
+    footerBus 3s ease-in-out infinite;
+
+}
+
+
+@keyframes footerBus {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-6px)
+      rotate(-3deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   FOOTER DESCRIPTION
+========================================================= */
+
+.footer-brand p {
+
+  color:
+    rgba(255,255,255,0.72);
+
+  font-size:
+    0.92rem;
+
+  line-height:
+    1.7;
+
+}
+
+
+/* =========================================================
+   FOOTER COLUMN
+========================================================= */
+
+.footer-column h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1.15rem;
+
+  margin-bottom:
+    18px;
+
+}
+
+
+/* =========================================================
+   FOOTER LINKS
+========================================================= */
+
+.footer-column a {
+
+  display:
+    block;
+
+  width:
+    fit-content;
+
+  margin-bottom:
+    11px;
+
+  color:
+    rgba(255,255,255,0.72);
+
+  font-size:
+    0.88rem;
+
+  transition:
+    0.25s ease;
+
+}
+
+
+.footer-column a:hover {
+
+  color:
+    var(--lime);
+
+  transform:
+    translateX(7px);
+
+}
+
+
+/* =========================================================
+   FOOTER SOCIALS
+========================================================= */
+
+.footer-socials {
+
+  display:
+    flex;
+
+  gap:
+    10px;
+
+  margin-top:
+    20px;
+
+}
+
+
+.footer-socials a {
+
+  width:
+    42px;
+
+  height:
+    42px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    13px;
+
+  background:
+    var(--green);
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1.05rem;
+
+  border:
+    2px solid var(--lime);
+
+  transition:
+    0.25s ease;
+
+}
+
+
+.footer-socials a:hover {
+
+  background:
+    var(--yellow);
+
+  transform:
+    translateY(-5px)
+    rotate(-6deg);
+
+}
+
+
+/* =========================================================
+   DESTINATION SIGN
+========================================================= */
+
+.footer-container::after {
+
+  content:
+    "🏁 SAFE TRAVELS!";
+
+  position:
+    absolute;
+
+  right:
+    0;
+
+  bottom:
+    -25px;
+
+  padding:
+    11px 17px;
+
+  border-radius:
+    12px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  border:
+    3px solid var(--dark-green);
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-weight:
+    900;
+
+  transform:
+    rotate(3deg);
+
+  box-shadow:
+    5px 6px 0 var(--pink);
+
+  animation:
+    destinationSign 3.5s ease-in-out infinite;
+
+}
+
+
+@keyframes destinationSign {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(3deg)
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(-2deg)
+      translateY(-7px);
+
+  }
+
+}
+
+
+/* =========================================================
+   FOOTER BOTTOM ROAD
+========================================================= */
+
+.footer-bottom {
+
+  position:
+    relative;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    75px auto 0;
+
+  padding-top:
+    23px;
+
+  border-top:
+    2px dashed
+    rgba(255,255,255,0.25);
+
+  display:
+    flex;
+
+  justify-content:
+    space-between;
+
+  align-items:
+    center;
+
+  gap:
+    20px;
+
+}
+
+
+.footer-bottom p {
+
+  margin:
+    0;
+
+  color:
+    rgba(255,255,255,0.55);
+
+  font-size:
+    0.78rem;
+
+}
+
+
+/* =========================================================
+   FOOTER MINI ROAD
+========================================================= */
+
+.footer-bottom::after {
+
+  content:
+    "🚌 ─────── 🛣️ ─────── 📍";
+
+  color:
+    var(--lime);
+
+  font-size:
+    0.85rem;
+
+  opacity:
+    0.8;
+
+  animation:
+    footerJourney 5s ease-in-out infinite;
+
+}
+
+
+@keyframes footerJourney {
+
+  0% {
+
+    transform:
+      translateX(-10px);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(10px);
+
+  }
+
+  100% {
+
+    transform:
+      translateX(-10px);
+
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING FOOTER DOTS
+========================================================= */
+
+.footer {
+
+  background-image:
+
+    radial-gradient(
+      circle at 10% 30%,
+      rgba(121,217,75,0.2) 0 4px,
+      transparent 5px
+    ),
+
+    radial-gradient(
+      circle at 80% 65%,
+      rgba(255,216,77,0.2) 0 5px,
+      transparent 6px
+    ),
+
+    radial-gradient(
+      circle at 60% 20%,
+      rgba(255,127,168,0.2) 0 3px,
+      transparent 4px
+    );
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .footer-container {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+    gap:
+      35px;
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .footer {
+
+    padding:
+      75px 20px 25px;
+
+  }
+
+  .footer-container {
+
+    grid-template-columns:
+      1fr;
+
+    gap:
+      30px;
+
+  }
+
+  .footer-brand {
+
+    max-width:
+      100%;
+
+  }
+
+  .footer-bottom {
+
+    flex-direction:
+      column;
+
+    text-align:
+      center;
+
+  }
+
+  .footer-bottom::after {
+
+    font-size:
+      0.75rem;
+
+  }
+
+  .footer-container::after {
+
+    position:
+      relative;
+
+    right:
+      auto;
+
+    bottom:
+      auto;
+
+    width:
+      fit-content;
+
+    margin-top:
+      10px;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 12 / 15
+   🔐 LOGIN + SIGNUP
+   CARTOON TRAVEL PASSPORT STYLE
+========================================================= */
+
+
+/* =========================================================
+   AUTH PAGE
+========================================================= */
+
+.login-page,
+.signup-page,
+.auth-page {
+
+  min-height: 100vh;
+
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 120px 20px 60px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #69d8ff 0%,
+      #a6eaff 35%,
+      #b7e978 70%,
+      #ffe071 100%
+    );
+
+}
+
+
+/* =========================================================
+   BIG BACKGROUND CIRCLES
+========================================================= */
+
+.login-page::before,
+.signup-page::before,
+.auth-page::before {
+
+  content: "";
+
+  position: absolute;
+
+  width: 430px;
+  height: 430px;
+
+  top: -170px;
+  right: -120px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(255,216,77,0.8);
+
+  box-shadow:
+    0 0 0 25px rgba(255,255,255,0.12);
+
+  animation:
+    authSun 6s ease-in-out infinite;
+
+}
+
+
+@keyframes authSun {
+
+  0%,
+  100% {
+
+    transform:
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      scale(1.08);
+
+  }
+
+}
+
+
+/* =========================================================
+   SECOND BACKGROUND BLOB
+========================================================= */
+
+.login-page::after,
+.signup-page::after,
+.auth-page::after {
+
+  content: "";
+
+  position: absolute;
+
+  width: 360px;
+  height: 360px;
+
+  bottom: -180px;
+  left: -120px;
+
+  border-radius: 50%;
+
+  background:
+    var(--pink);
+
+  opacity:
+    0.55;
+
+  animation:
+    authBlob 8s ease-in-out infinite;
+
+}
+
+
+@keyframes authBlob {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(0deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(15deg)
+      scale(1.15);
+
+  }
+
+}
+
+
+/* =========================================================
+   AUTH CONTAINER
+========================================================= */
+
+.login-container,
+.signup-container,
+.auth-container {
+
+  position:
+    relative;
+
+  z-index:
+    10;
+
+  width:
+    min(470px, 100%);
+
+  padding:
+    42px 38px;
+
+  border-radius:
+    34px;
+
+  background:
+    rgba(255,255,255,0.94);
+
+  border:
+    5px solid var(--dark-green);
+
+  box-shadow:
+    10px 12px 0 var(--dark-green),
+    0 30px 60px rgba(18,61,50,0.18);
+
+  animation:
+    authEnter 0.7s ease both;
+
+}
+
+
+@keyframes authEnter {
+
+  from {
+
+    opacity:
+      0;
+
+    transform:
+      translateY(30px)
+      rotate(2deg);
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+    transform:
+      translateY(0)
+      rotate(0deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   PASSPORT STAMP
+========================================================= */
+
+.login-container::before,
+.signup-container::before,
+.auth-container::before {
+
+  content:
+    "✈ SAFE YATRA";
+
+  position:
+    absolute;
+
+  top:
+    -20px;
+
+  right:
+    25px;
+
+  padding:
+    9px 15px;
+
+  border:
+    3px dashed var(--dark-green);
+
+  border-radius:
+    12px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  font-family:
+    monospace;
+
+  font-weight:
+    900;
+
+  font-size:
+    0.72rem;
+
+  transform:
+    rotate(6deg);
+
+}
+
+
+/* =========================================================
+   AUTH TITLE
+========================================================= */
+
+.login-container h1,
+.signup-container h1,
+.auth-container h1 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  text-align:
+    center;
+
+  font-size:
+    2.6rem;
+
+  line-height:
+    1;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    10px;
+
+}
+
+
+/* =========================================================
+   AUTH SUBTITLE
+========================================================= */
+
+.login-container > p,
+.signup-container > p,
+.auth-container > p {
+
+  text-align:
+    center;
+
+  color:
+    var(--dark-green);
+
+  opacity:
+    0.7;
+
+  font-size:
+    0.9rem;
+
+  margin-bottom:
+    28px;
+
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.login-container form,
+.signup-container form,
+.auth-container form {
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  gap:
+    16px;
+
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.login-container label,
+.signup-container label,
+.auth-container label {
+
+  font-weight:
+    800;
+
+  font-size:
+    0.85rem;
+
+  color:
+    var(--dark-green);
+
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.login-container input,
+.signup-container input,
+.auth-container input {
+
+  width:
+    100%;
+
+  padding:
+    14px 16px;
+
+  border:
+    3px solid rgba(18,61,50,0.2);
+
+  border-radius:
+    15px;
+
+  outline:
+    none;
+
+  background:
+    #f7fff1;
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.95rem;
+
+  transition:
+    0.25s ease;
+
+}
+
+
+/* =========================================================
+   INPUT FOCUS
+========================================================= */
+
+.login-container input:focus,
+.signup-container input:focus,
+.auth-container input:focus {
+
+  border-color:
+    var(--green);
+
+  background:
+    white;
+
+  box-shadow:
+    0 0 0 5px rgba(121,217,75,0.18);
+
+  transform:
+    translateY(-2px);
+
+}
+
+
+/* =========================================================
+   AUTH BUTTON
+========================================================= */
+
+.login-container button,
+.signup-container button,
+.auth-container button {
+
+  width:
+    100%;
+
+  margin-top:
+    8px;
+
+  padding:
+    15px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    16px;
+
+  background:
+    var(--green);
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1rem;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    0 6px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.login-container button:hover,
+.signup-container button:hover,
+.auth-container button:hover {
+
+  background:
+    var(--yellow);
+
+  transform:
+    translateY(-4px);
+
+  box-shadow:
+    0 10px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   AUTH LINKS
+========================================================= */
+
+.login-container a,
+.signup-container a,
+.auth-container a {
+
+  color:
+    var(--green);
+
+  font-weight:
+    800;
+
+  text-decoration:
+    none;
+
+}
+
+
+.login-container a:hover,
+.signup-container a:hover,
+.auth-container a:hover {
+
+  color:
+    var(--pink);
+
+}
+
+
+/* =========================================================
+   SMALL TRAVEL DECORATION
+========================================================= */
+
+.login-container::after,
+.signup-container::after,
+.auth-container::after {
+
+  content:
+    "🗺️  🧳  📍";
+
+  position:
+    absolute;
+
+  bottom:
+    -23px;
+
+  left:
+    25px;
+
+  padding:
+    7px 13px;
+
+  border-radius:
+    12px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    15px;
+
+  box-shadow:
+    4px 5px 0 var(--pink);
+
+  animation:
+    authTravel 3s ease-in-out infinite;
+
+}
+
+
+@keyframes authTravel {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-2deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-6px)
+      rotate(2deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+  .login-page,
+  .signup-page,
+  .auth-page {
+
+    padding:
+      100px 18px 50px;
+
+  }
+
+  .login-container,
+  .signup-container,
+  .auth-container {
+
+    padding:
+      35px 22px;
+
+    border-radius:
+      27px;
+
+    box-shadow:
+      7px 9px 0 var(--dark-green);
+
+  }
+
+  .login-container h1,
+  .signup-container h1,
+  .auth-container h1 {
+
+    font-size:
+      2.2rem;
+
+  }
+
+}
+/* =========================================================
+   SAFETYATRA
+   PART 13 / 15
+   🛡️ SAFETY TIPS + EMERGENCY CONTACTS
+========================================================= */
+
+
+/* =========================================================
+   SAFETY TIPS PAGE
+========================================================= */
+
+.safety-tips-page {
+
+  position: relative;
+
+  min-height: 100vh;
+
+  padding: 130px 6% 100px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #c8f36a 0%,
+      #ffe36e 45%,
+      #ff9fbd 100%
+    );
+
+}
+
+
+/* =========================================================
+   SAFETY TITLE
+========================================================= */
+
+.safety-tips-page h1 {
+
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.6rem, 5vw, 4.5rem);
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    15px;
+
+}
+
+
+/* =========================================================
+   SAFETY SUBTITLE
+========================================================= */
+
+.safety-tips-page > p {
+
+  position: relative;
+
+  z-index: 5;
+
+  max-width:
+    650px;
+
+  margin:
+    0 auto 55px;
+
+  text-align:
+    center;
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1rem;
+
+  line-height:
+    1.7;
+
+}
+
+
+/* =========================================================
+   SAFETY TIPS GRID
+========================================================= */
+
+.safety-tips-grid {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap:
+    28px;
+
+}
+
+
+/* =========================================================
+   SAFETY TIP CARD
+========================================================= */
+
+.safety-tip-card {
+
+  min-height:
+    270px;
+
+  padding:
+    30px;
+
+  border-radius:
+    30px;
+
+  background:
+    white;
+
+  border:
+    4px solid var(--dark-green);
+
+  box-shadow:
+    8px 9px 0 var(--dark-green);
+
+  transition:
+    0.3s ease;
+
+}
+
+
+.safety-tip-card:nth-child(1) {
+
+  background:
+    var(--yellow);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.safety-tip-card:nth-child(2) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.safety-tip-card:nth-child(3) {
+
+  background:
+    var(--pink);
+
+  transform:
+    rotate(-1deg);
+
+}
+
+
+.safety-tip-card:nth-child(4) {
+
+  background:
+    var(--lime);
+
+  transform:
+    rotate(1deg);
+
+}
+
+
+.safety-tip-card:nth-child(5) {
+
+  background:
+    #c9b6ff;
+
+  transform:
+    rotate(-1.5deg);
+
+}
+
+
+.safety-tip-card:nth-child(6) {
+
+  background:
+    #ffb86b;
+
+  transform:
+    rotate(2deg);
+
+}
+
+
+.safety-tip-card:hover {
+
+  transform:
+    translateY(-12px)
+    rotate(0deg)
+    scale(1.02);
+
+  box-shadow:
+    11px 14px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   SAFETY ICON
+========================================================= */
+
+.safety-tip-icon {
+
+  width:
+    65px;
+
+  height:
+    65px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    20px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1.6rem;
+
+  margin-bottom:
+    18px;
+
+  border:
+    3px solid var(--dark-green);
+
+  box-shadow:
+    4px 5px 0 rgba(18,61,50,0.2);
+
+}
+
+
+/* =========================================================
+   SAFETY CARD TEXT
+========================================================= */
+
+.safety-tip-card h2,
+.safety-tip-card h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.45rem;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    10px;
+
+}
+
+
+.safety-tip-card p {
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.9rem;
+
+  line-height:
+    1.6;
+
+}
+
+
+/* =========================================================
+   EMERGENCY CONTACTS PAGE
+========================================================= */
+
+.emergency-page {
+
+  position:
+    relative;
+
+  min-height:
+    100vh;
+
+  padding:
+    130px 6% 110px;
+
+  overflow:
+    hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff718f 0%,
+      #ffab76 45%,
+      #ffe36e 100%
+    );
+
+}
+
+
+/* =========================================================
+   EMERGENCY PAGE TITLE
+========================================================= */
+
+.emergency-page h1 {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  text-align:
+    center;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.5rem);
+
+  color:
+    white;
+
+  text-shadow:
+    5px 6px 0 var(--dark-green);
+
+  margin-bottom:
+    12px;
+
+}
+
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.emergency-subtitle {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  max-width:
+    700px;
+
+  margin:
+    0 auto 60px;
+
+  text-align:
+    center;
+
+  color:
+    var(--dark-green);
+
+  font-weight:
+    700;
+
+  line-height:
+    1.7;
+
+}
+
+
+/* =========================================================
+   CONTACT GRID
+========================================================= */
+
+.contact-grid {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    min(1100px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(2, 1fr);
+
+  gap:
+    30px;
+
+}
+
+
+/* =========================================================
+   CONTACT CARD
+========================================================= */
+
+.contact-card {
+
+  position:
+    relative;
+
+  min-height:
+    300px;
+
+  padding:
+    32px;
+
+  border:
+    5px solid var(--dark-green);
+
+  border-radius:
+    32px;
+
+  background:
+    white;
+
+  box-shadow:
+    9px 10px 0 var(--dark-green);
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  justify-content:
+    center;
+
+  transition:
+    0.3s ease;
+
+}
+
+
+/* =========================================================
+   CARD COLOURS
+========================================================= */
+
+.contact-card:nth-child(1) {
+
+  background:
+    var(--yellow);
+
+  transform:
+    rotate(-2deg);
+
+}
+
+
+.contact-card:nth-child(2) {
+
+  background:
+    var(--lime);
+
+  transform:
+    rotate(1.5deg);
+
+}
+
+
+.contact-card:nth-child(3) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(-1deg);
+
+}
+
+
+.contact-card:nth-child(4) {
+
+  background:
+    var(--pink);
+
+  transform:
+    rotate(2deg);
+
+}
+
+
+/* =========================================================
+   CONTACT HOVER
+========================================================= */
+
+.contact-card:hover {
+
+  transform:
+    translateY(-12px)
+    rotate(0deg)
+    scale(1.025);
+
+  box-shadow:
+    12px 16px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   CONTACT ICON
+========================================================= */
+
+.contact-icon {
+
+  width:
+    70px;
+
+  height:
+    70px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    22px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1.7rem;
+
+  margin-bottom:
+    18px;
+
+  border:
+    3px solid var(--dark-green);
+
+}
+
+
+/* =========================================================
+   CONTACT TITLE
+========================================================= */
+
+.contact-card h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.35rem;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    3px;
+
+}
+
+
+/* =========================================================
+   BIG EMERGENCY NUMBER
+========================================================= */
+
+.contact-card h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    3.4rem;
+
+  line-height:
+    1;
+
+  color:
+    var(--dark-green);
+
+  margin:
+    5px 0 12px;
+
+}
+
+
+/* =========================================================
+   CONTACT DESCRIPTION
+========================================================= */
+
+.contact-card p {
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.9rem;
+
+  line-height:
+    1.5;
+
+  margin-bottom:
+    18px;
+
+}
+
+
+/* =========================================================
+   CALL BUTTON
+========================================================= */
+
+.call-btn {
+
+  width:
+    fit-content;
+
+  padding:
+    12px 24px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    14px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-weight:
+    900;
+
+  font-size:
+    0.9rem;
+
+  box-shadow:
+    4px 5px 0 rgba(18,61,50,0.3);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.call-btn:hover {
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-4px);
+
+}
+
+
+/* =========================================================
+   CONTACT CARD DECORATION
+========================================================= */
+
+.contact-card::after {
+
+  content:
+    "✦";
+
+  position:
+    absolute;
+
+  top:
+    18px;
+
+  right:
+    22px;
+
+  font-size:
+    25px;
+
+  color:
+    var(--dark-green);
+
+  animation:
+    emergencySpark 2s ease-in-out infinite;
+
+}
+
+
+@keyframes emergencySpark {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(0deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(25deg)
+      scale(1.25);
+
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .safety-tips-grid {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+  .contact-grid {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .safety-tips-page,
+  .emergency-page {
+
+    padding:
+      105px 20px 80px;
+
+  }
+
+  .safety-tips-grid {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+  .safety-tip-card,
+  .contact-card {
+
+    transform:
+      none;
+
+  }
+
+  .safety-tip-card:hover,
+  .contact-card:hover {
+
+    transform:
+      translateY(-8px);
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 14 / 15
+   🌤️ WEATHER + 📍 LOCATION + 🗺️ EXPLORE
+========================================================= */
+
+
+/* =========================================================
+   🌤️ WEATHER PAGE
+========================================================= */
+
+.weather-page {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  padding: 125px 6% 100px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #69d8ff,
+      #a8edff 45%,
+      #d6f56b 100%
+    );
+
+}
+
+
+.weather-page h1 {
+
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.5rem);
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    15px;
+
+}
+
+
+.weather-page > p {
+
+  text-align: center;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    45px;
+
+}
+
+
+/* WEATHER CARD */
+
+.weather-card {
+
+  position: relative;
+
+  z-index: 5;
+
+  width:
+    min(620px, 100%);
+
+  min-height:
+    360px;
+
+  margin:
+    auto;
+
+  padding:
+    40px;
+
+  border:
+    5px solid var(--dark-green);
+
+  border-radius:
+    38px;
+
+  background:
+    var(--yellow);
+
+  box-shadow:
+    10px 12px 0 var(--dark-green);
+
+  text-align:
+    center;
+
+  animation:
+    weatherFloat 4s ease-in-out infinite;
+
+}
+
+
+@keyframes weatherFloat {
+
+  0%,
+  100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+
+}
+
+
+.weather-card h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    2rem;
+
+  color:
+    var(--dark-green);
+
+}
+
+
+.weather-card h3 {
+
+  font-size:
+    4rem;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  color:
+    var(--dark-green);
+
+  margin:
+    20px 0;
+
+}
+
+
+.weather-card p {
+
+  color:
+    var(--dark-green);
+
+  font-weight:
+    700;
+
+}
+
+
+/* WEATHER ICON */
+
+.weather-icon {
+
+  width:
+    95px;
+
+  height:
+    95px;
+
+  margin:
+    0 auto 15px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    50%;
+
+  background:
+    #fff;
+
+  border:
+    4px solid var(--dark-green);
+
+  font-size:
+    3rem;
+
+  box-shadow:
+    5px 6px 0 var(--dark-green);
+
+}
+
+
+/* WEATHER BUTTON */
+
+.weather-page button {
+
+  padding:
+    14px 24px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    15px;
+
+  background:
+    var(--green);
+
+  color:
+    var(--dark-green);
+
+  font-weight:
+    900;
+
+  box-shadow:
+    4px 5px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.weather-page button:hover {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  transform:
+    translateY(-4px);
+
+}
+
+
+/* =========================================================
+   📍 LOCATION PAGE
+========================================================= */
+
+.location-page {
+
+  min-height:
+    100vh;
+
+  position:
+    relative;
+
+  padding:
+    120px 6% 90px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  background-size:
+    cover;
+
+  background-position:
+    center;
+
+  overflow:
+    hidden;
+
+}
+
+
+.location-overlay {
+
+  position:
+    absolute;
+
+  inset:
+    0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(102,211,82,0.78),
+      rgba(255,220,85,0.72),
+      rgba(255,125,166,0.68)
+    );
+
+  backdrop-filter:
+    blur(3px);
+
+}
+
+
+/* LOCATION CONTENT */
+
+.location-content {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    min(850px, 100%);
+
+  text-align:
+    center;
+
+}
+
+
+.location-content h1 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.6rem, 5vw, 4.4rem);
+
+  color:
+    white;
+
+  text-shadow:
+    5px 6px 0 var(--dark-green);
+
+  margin-bottom:
+    28px;
+
+}
+
+
+/* LOCATE BUTTON */
+
+.location-btn {
+
+  padding:
+    17px 35px;
+
+  border:
+    4px solid var(--dark-green);
+
+  border-radius:
+    18px;
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    1rem;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    6px 7px 0 var(--dark-green);
+
+  transition:
+    0.25s ease;
+
+}
+
+
+.location-btn:hover {
+
+  transform:
+    translateY(-6px)
+    rotate(-2deg);
+
+  background:
+    var(--lime);
+
+}
+
+
+/* LOCATION CARD */
+
+.location-card {
+
+  width:
+    min(700px, 100%);
+
+  margin:
+    40px auto 0;
+
+  padding:
+    35px;
+
+  border:
+    5px solid var(--dark-green);
+
+  border-radius:
+    32px;
+
+  background:
+    rgba(255,255,255,0.94);
+
+  box-shadow:
+    9px 10px 0 var(--dark-green);
+
+  animation:
+    locationCardIn 0.5s ease;
+
+}
+
+
+@keyframes locationCardIn {
+
+  from {
+
+    opacity:
+      0;
+
+    transform:
+      translateY(25px)
+      scale(0.96);
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+.location-card h2 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    25px;
+
+}
+
+
+/* COORDINATES */
+
+.coordinates {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap:
+    18px;
+
+  margin-bottom:
+    25px;
+
+}
+
+
+.coordinates > div {
+
+  padding:
+    20px;
+
+  border-radius:
+    20px;
+
+  background:
+    var(--sky);
+
+  border:
+    3px solid var(--dark-green);
+
+}
+
+
+.coordinates span {
+
+  display:
+    block;
+
+  font-size:
+    0.8rem;
+
+  font-weight:
+    800;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    8px;
+
+}
+
+
+.coordinates strong {
+
+  display:
+    block;
+
+  font-family:
+    monospace;
+
+  font-size:
+    0.9rem;
+
+  color:
+    var(--dark-green);
+
+  word-break:
+    break-all;
+
+}
+
+
+/* MAP BUTTONS */
+
+.map-buttons {
+
+  display:
+    flex;
+
+  justify-content:
+    center;
+
+  gap:
+    15px;
+
+  flex-wrap:
+    wrap;
+
+}
+
+
+.map-btn {
+
+  padding:
+    13px 19px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    14px;
+
+  background:
+    var(--green);
+
+  color:
+    var(--dark-green);
+
+  font-weight:
+    900;
+
+  box-shadow:
+    4px 5px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.map-btn:hover {
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  transform:
+    translateY(-4px);
+
+}
+
+
+/* =========================================================
+   🗺️ EXPLORE PAGE
+========================================================= */
+
+.explore-page {
+
+  min-height:
+    100vh;
+
+  position:
+    relative;
+
+  padding:
+    125px 6% 100px;
+
+  overflow:
+    hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #ffe875 0%,
+      #b8ef75 45%,
+      #75dfff 100%
+    );
+
+}
+
+
+.explore-page h1 {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  text-align:
+    center;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    clamp(2.7rem, 5vw, 4.5rem);
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    12px;
+
+}
+
+
+.explore-page > p {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  max-width:
+    650px;
+
+  margin:
+    0 auto 40px;
+
+  text-align:
+    center;
+
+  color:
+    var(--dark-green);
+
+  line-height:
+    1.6;
+
+}
+
+
+/* =========================================================
+   EXPLORE SEARCH
+========================================================= */
+
+.explore-search {
+
+  position:
+    relative;
+
+  z-index:
+    10;
+
+  width:
+    min(750px, 100%);
+
+  margin:
+    0 auto 60px;
+
+  padding:
+    9px;
+
+  display:
+    flex;
+
+  gap:
+    10px;
+
+  border:
+    4px solid var(--dark-green);
+
+  border-radius:
+    20px;
+
+  background:
+    white;
+
+  box-shadow:
+    7px 8px 0 var(--dark-green);
+
+}
+
+
+.explore-search input {
+
+  flex:
+    1;
+
+  min-width:
+    0;
+
+  padding:
+    14px 16px;
+
+  border:
+    none;
+
+  outline:
+    none;
+
+  background:
+    transparent;
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.95rem;
+
+}
+
+
+.explore-search button {
+
+  flex-shrink:
+    0;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    8px;
+
+  padding:
+    13px 22px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    14px;
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    3px 4px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.explore-search button:hover {
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-3px);
+
+}
+
+
+/* =========================================================
+   EXPLORE GRID
+========================================================= */
+
+.explore-grid {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    min(1150px, 100%);
+
+  margin:
+    auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap:
+    28px;
+
+}
+
+
+/* =========================================================
+   EXPLORE CARD
+========================================================= */
+
+.explore-card {
+
+  position:
+    relative;
+
+  min-height:
+    300px;
+
+  padding:
+    28px;
+
+  border:
+    4px solid var(--dark-green);
+
+  border-radius:
+    28px;
+
+  background:
+    var(--yellow);
+
+  box-shadow:
+    7px 8px 0 var(--dark-green);
+
+  transition:
+    0.3s ease;
+
+}
+
+
+.explore-card:nth-child(3n + 2) {
+
+  background:
+    var(--sky);
+
+  transform:
+    rotate(1deg);
+
+}
+
+
+.explore-card:nth-child(3n + 3) {
+
+  background:
+    var(--pink);
+
+}
+
+
+.explore-card:hover {
+
+  transform:
+    translateY(-10px)
+    rotate(0deg)
+    scale(1.02);
+
+  box-shadow:
+    10px 13px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   EXPLORE ICON
+========================================================= */
+
+.explore-icon {
+
+  width:
+    58px;
+
+  height:
+    58px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    18px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-size:
+    1.4rem;
+
+  margin-bottom:
+    17px;
+
+}
+
+
+/* =========================================================
+   EXPLORE CARD TITLE
+========================================================= */
+
+.explore-card h3 {
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.35rem;
+
+  color:
+    var(--dark-green);
+
+  margin-bottom:
+    10px;
+
+}
+
+
+/* =========================================================
+   EXPLORE ADDRESS
+========================================================= */
+
+.explore-card p {
+
+  color:
+    var(--dark-green);
+
+  font-size:
+    0.85rem;
+
+  line-height:
+    1.55;
+
+  margin-bottom:
+    20px;
+
+}
+
+
+/* =========================================================
+   OPEN MAP BUTTON
+========================================================= */
+
+.explore-btn {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    8px;
+
+  padding:
+    11px 15px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    13px;
+
+  background:
+    var(--dark-green);
+
+  color:
+    var(--yellow);
+
+  font-weight:
+    900;
+
+  box-shadow:
+    4px 5px 0 rgba(18,61,50,0.25);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.explore-btn:hover {
+
+  background:
+    white;
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-3px);
+
+}
+
+
+/* =========================================================
+   EXPLORE RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .explore-grid {
+
+    grid-template-columns:
+      repeat(2, 1fr);
+
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .explore-page {
+
+    padding:
+      105px 20px 80px;
+
+  }
+
+  .explore-search {
+
+    flex-direction:
+      column;
+
+    padding:
+      8px;
+
+  }
+
+  .explore-search button {
+
+    width:
+      100%;
+
+  }
+
+  .explore-grid {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+  .location-card {
+
+    padding:
+      25px 18px;
+
+  }
+
+  .coordinates {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+  .map-buttons {
+
+    flex-direction:
+      column;
+
+  }
+
+  .map-btn {
+
+    width:
+      100%;
+
+  }
+
+}/* =========================================================
+   SAFETYATRA
+   PART 15 / 15
+   🚌 NAVBAR — CRAZY TRAVEL NAV
+========================================================= */
+
+.navbar {
+
+  position: fixed;
+
+  top: 15px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: min(1200px, 94%);
+
+  height: 72px;
+
+  z-index: 9999;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 22px;
+
+  border: 4px solid var(--dark-green);
+
+  border-radius: 24px;
+
+  background:
+    rgba(255,255,255,0.92);
+
+  backdrop-filter:
+    blur(15px);
+
+  box-shadow:
+    6px 7px 0 var(--dark-green);
+
+  transition:
+    0.3s ease;
+
+}
+
+
+/* =========================================================
+   NAV HOVER
+========================================================= */
+
+.navbar:hover {
+
+  transform:
+    translateX(-50%)
+    translateY(-3px);
+
+  box-shadow:
+    8px 10px 0 var(--dark-green);
+
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.navbar-logo {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    10px;
+
+  color:
+    var(--dark-green);
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.5rem;
+
+  font-weight:
+    900;
+
+  text-decoration:
+    none;
+
+}
+
+
+/* =========================================================
+   LOGO ICON
+========================================================= */
+
+.navbar-logo::before {
+
+  content:
+    "🚌";
+
+  width:
+    45px;
+
+  height:
+    45px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    14px;
+
+  background:
+    var(--yellow);
+
+  border:
+    3px solid var(--dark-green);
+
+  box-shadow:
+    3px 4px 0 var(--dark-green);
+
+  font-size:
+    23px;
+
+  animation:
+    navBus 3s ease-in-out infinite;
+
+}
+
+
+@keyframes navBus {
+
+  0%,
+  100% {
+
+    transform:
+      translateX(0)
+      rotate(0deg);
+
+  }
+
+  45% {
+
+    transform:
+      translateX(3px)
+      rotate(-2deg);
+
+  }
+
+  55% {
+
+    transform:
+      translateX(3px)
+      rotate(2deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   NAV LINKS
+========================================================= */
+
+.navbar-links {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    7px;
+
+  list-style:
+    none;
+
+  margin:
+    0;
+
+  padding:
+    0;
+
+}
+
+
+/* =========================================================
+   INDIVIDUAL LINK
+========================================================= */
+
+.navbar-links a {
+
+  position:
+    relative;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  padding:
+    10px 13px;
+
+  border-radius:
+    13px;
+
+  color:
+    var(--dark-green);
+
+  text-decoration:
+    none;
+
+  font-size:
+    0.84rem;
+
+  font-weight:
+    800;
+
+  transition:
+    0.25s ease;
+
+}
+
+
+/* =========================================================
+   LINK HOVER
+========================================================= */
+
+.navbar-links a:hover {
+
+  background:
+    var(--lime);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-3px)
+    rotate(-1deg);
+
+}
+
+
+/* =========================================================
+   ACTIVE-LIKE UNDERLINE
+========================================================= */
+
+.navbar-links a::after {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  left:
+    50%;
+
+  bottom:
+    5px;
+
+  width:
+    0;
+
+  height:
+    3px;
+
+  border-radius:
+    10px;
+
+  background:
+    var(--pink);
+
+  transform:
+    translateX(-50%);
+
+  transition:
+    width 0.25s ease;
+
+}
+
+
+.navbar-links a:hover::after {
+
+  width:
+    55%;
+
+}
+
+
+/* =========================================================
+   NAV ACTION / LOGIN BUTTON
+========================================================= */
+
+.navbar button {
+
+  padding:
+    10px 17px;
+
+  border:
+    3px solid var(--dark-green);
+
+  border-radius:
+    13px;
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  font-size:
+    0.82rem;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    3px 4px 0 var(--dark-green);
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.navbar button:hover {
+
+  background:
+    var(--yellow);
+
+  color:
+    var(--dark-green);
+
+  transform:
+    translateY(-3px);
+
+}
+
+
+/* =========================================================
+   FLOATING NAV DECORATION
+========================================================= */
+
+.navbar::after {
+
+  content:
+    "✦";
+
+  position:
+    absolute;
+
+  right:
+    -9px;
+
+  top:
+    -10px;
+
+  width:
+    25px;
+
+  height:
+    25px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border-radius:
+    50%;
+
+  background:
+    var(--pink);
+
+  color:
+    white;
+
+  font-size:
+    12px;
+
+  border:
+    2px solid var(--dark-green);
+
+  animation:
+    navSpark 2s ease-in-out infinite;
+
+}
+
+
+@keyframes navSpark {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(0deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(25deg)
+      scale(1.2);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE NAV
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .navbar {
+
+    height:
+      auto;
+
+    min-height:
+      65px;
+
+    padding:
+      9px 13px;
+
+  }
+
+  .navbar-logo {
+
+    font-size:
+      1.2rem;
+
+  }
+
+  .navbar-logo::before {
+
+    width:
+      38px;
+
+    height:
+      38px;
+
+    font-size:
+      19px;
+
+  }
+
+  .navbar-links {
+
+    gap:
+      2px;
+
+  }
+
+  .navbar-links a {
+
+    padding:
+      8px 8px;
+
+    font-size:
+      0.72rem;
+
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .navbar {
+
+    width:
+      92%;
+
+    border-radius:
+      19px;
+
+  }
+
+  .navbar-logo {
+
+    font-size:
+      0;
+
+  }
+
+  .navbar-logo::before {
+
+    font-size:
+      20px;
+
+  }
+
+  .navbar-links {
+
+    flex-wrap:
+      wrap;
+
+    justify-content:
+      flex-end;
+
+    max-width:
+      78%;
+
+  }
+
+  .navbar-links a {
+
+    font-size:
+      0.68rem;
+
+    padding:
+      7px 6px;
+
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL SCREEN
+========================================================= */
+
+@media (max-width: 430px) {
+
+  .navbar {
+
+    top:
+      8px;
+
+    padding:
+      7px 9px;
+
+  }
+
+  .navbar-logo::before {
+
+    width:
+      35px;
+
+    height:
+      35px;
+
+    font-size:
+      17px;
+
+  }
+
+  .navbar-links a {
+
+    font-size:
+      0.62rem;
+
+    padding:
+      6px 5px;
+
+  }
+
+}
+/* =========================================================
+   SAFETYATRA NAVBAR
+   EXACT CSS FOR YOUR CURRENT Navbar.jsx
+   ========================================================= */
+
+nav {
+
+  position: fixed;
+
+  top: 18px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 94%;
+  max-width: 1250px;
+
+  min-height: 72px;
+
+  z-index: 9999;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 10px 18px;
+
+  border: 4px solid #123d32;
+
+  border-radius: 25px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.96),
+      rgba(238,255,205,0.94)
+    );
+
+  backdrop-filter: blur(15px);
+
+  box-shadow:
+    7px 8px 0 #123d32;
+
+  transition: 0.3s ease;
+
+}
+
+
+/* =========================================================
+   NAV HOVER
+   ========================================================= */
+
+nav:hover {
+
+  transform:
+    translateX(-50%)
+    translateY(-3px);
+
+  box-shadow:
+    9px 11px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+nav h2 {
+
+  position: relative;
+
+  margin: 0;
+
+  padding-left: 53px;
+
+  color: #123d32;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size: 1.55rem;
+
+  font-weight: 900;
+
+  white-space: nowrap;
+
+}
+
+
+/* BUS ICON */
+
+nav h2::before {
+
+  content: "🚌";
+
+  position: absolute;
+
+  left: 0;
+  top: 50%;
+
+  transform:
+    translateY(-50%);
+
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #ffe04f;
+
+  border: 3px solid #123d32;
+
+  box-shadow:
+    3px 4px 0 #123d32;
+
+  font-size: 21px;
+
+  animation:
+    navBusMove 2.5s ease-in-out infinite;
+
+}
+
+
+@keyframes navBusMove {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(-50%)
+      rotate(0deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-58%)
+      rotate(-4deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   UL
+   ========================================================= */
+
+nav ul {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 5px;
+
+  list-style: none;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+/* =========================================================
+   NORMAL NAV LINKS
+   ========================================================= */
+
+nav li {
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+nav li a {
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  padding: 10px 11px;
+
+  border-radius: 14px;
+
+  color: #123d32;
+
+  text-decoration: none;
+
+  font-size: 0.82rem;
+
+  font-weight: 800;
+
+  transition: 0.25s ease;
+
+}
+
+
+/* =========================================================
+   ICONS
+   ========================================================= */
+
+nav li a svg {
+
+  font-size: 15px;
+
+  transition:
+    0.25s ease;
+
+}
+
+
+/* =========================================================
+   LINK HOVER
+   ========================================================= */
+
+nav li a:hover {
+
+  background: #b7ed69;
+
+  transform:
+    translateY(-4px)
+    rotate(-1deg);
+
+  box-shadow:
+    3px 4px 0 #123d32;
+
+}
+
+
+nav li a:hover svg {
+
+  transform:
+    rotate(-10deg)
+    scale(1.15);
+
+}
+
+
+/* =========================================================
+   DIFFERENT COLOURS FOR EACH OPTION
+   ========================================================= */
+
+nav li:nth-child(1) a:hover {
+
+  background: #ffe04f;
+
+}
+
+
+nav li:nth-child(2) a:hover {
+
+  background: #73dcff;
+
+}
+
+
+nav li:nth-child(3) a:hover {
+
+  background: #b7ed69;
+
+}
+
+
+nav li:nth-child(4) a:hover {
+
+  background: #ff9fbc;
+
+}
+
+
+nav li:nth-child(5) a:hover {
+
+  background: #c8b5ff;
+
+}
+
+
+nav li:nth-child(6) a:hover {
+
+  background: #ffae6b;
+
+}
+
+
+/* =========================================================
+   UNDERLINE
+   ========================================================= */
+
+nav li a::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: 50%;
+  bottom: 3px;
+
+  width: 0;
+  height: 3px;
+
+  border-radius: 10px;
+
+  background: #ff6f9d;
+
+  transform:
+    translateX(-50%);
+
+  transition:
+    width 0.25s ease;
+
+}
+
+
+nav li a:hover::after {
+
+  width: 55%;
+
+}
+
+
+/* =========================================================
+   PROFILE BUTTON
+   ========================================================= */
+
+nav ul > a {
+
+  text-decoration: none;
+
+}
+
+
+.profile-btn {
+
+  margin-left: 7px;
+
+  padding:
+    11px 16px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    14px;
+
+  background:
+    #ff6f9d;
+
+  color:
+    white;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    0.82rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    0.2s ease;
+
+}
+
+
+.profile-btn:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-4px)
+    rotate(2deg);
+
+  box-shadow:
+    5px 7px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   LITTLE DECORATION
+   ========================================================= */
+
+nav::after {
+
+  content: "✦";
+
+  position: absolute;
+
+  top: -13px;
+  right: 18px;
+
+  width: 26px;
+  height: 26px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #ff6f9d;
+
+  color: white;
+
+  border: 2px solid #123d32;
+
+  font-size: 12px;
+
+  animation:
+    navStar 2s ease-in-out infinite;
+
+}
+
+
+@keyframes navStar {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(0deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(25deg)
+      scale(1.2);
+
+  }
+
+}
+
+
+/* =========================================================
+   ROAD STRIPE UNDER NAV
+   ========================================================= */
+
+nav::before {
+
+  content: "";
+
+  position: absolute;
+
+  left: 75px;
+  right: 75px;
+
+  bottom: -9px;
+
+  height: 5px;
+
+  border-radius: 10px;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #ffe04f 0 22px,
+      transparent 22px 42px
+    );
+
+  opacity: 0.9;
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+  nav {
+
+    width: 96%;
+
+  }
+
+  nav h2 {
+
+    font-size: 1.35rem;
+
+    padding-left: 47px;
+
+  }
+
+  nav h2::before {
+
+    width: 39px;
+    height: 39px;
+
+    font-size: 18px;
+
+  }
+
+  nav li a {
+
+    padding: 9px 7px;
+
+    font-size: 0.72rem;
+
+  }
+
+  .profile-btn {
+
+    padding:
+      9px 11px;
+
+    font-size:
+      0.72rem;
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  nav {
+
+    top: 10px;
+
+    width: 94%;
+
+    padding:
+      8px 10px;
+
+    border-radius:
+      20px;
+
+  }
+
+  nav h2 {
+
+    font-size: 0;
+
+    padding-left: 0;
+
+  }
+
+  nav h2::before {
+
+    position: relative;
+
+    left: auto;
+    top: auto;
+
+    transform: none;
+
+    width: 40px;
+    height: 40px;
+
+  }
+
+  nav ul {
+
+    gap: 3px;
+
+  }
+
+  nav li a span {
+
+    display: none;
+
+  }
+
+  nav li a {
+
+    width: 38px;
+    height: 38px;
+
+    padding: 0;
+
+    justify-content: center;
+
+    border-radius: 12px;
+
+  }
+
+  nav li a svg {
+
+    font-size: 16px;
+
+  }
+
+  .profile-btn {
+
+    font-size: 0;
+
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+
+    margin-left: 3px;
+
+  }
+
+  .profile-btn::before {
+
+    content: "👤";
+
+    font-size: 16px;
+
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 450px) {
+
+  nav {
+
+    width: 95%;
+
+    min-height: 58px;
+
+  }
+
+  nav h2::before {
+
+    width: 35px;
+    height: 35px;
+
+    font-size: 16px;
+
+  }
+
+  nav li a {
+
+    width: 33px;
+    height: 33px;
+
+  }
+
+  nav li a svg {
+
+    font-size: 14px;
+
+  }
+
+  .profile-btn {
+
+    width: 34px;
+    height: 34px;
+
+  }
+
+}
+/* =========================================================
+   🤖 SAFETYATRA AI ASSISTANT
+   EXACT CSS FOR CURRENT AIAssistant.jsx
+========================================================= */
+
+.ai-page {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 145px 20px 100px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #65d9ff 0%,
+      #b9ee70 42%,
+      #ffe05a 72%,
+      #ff91b5 100%
+    );
+
+}
+
+
+/* =========================================================
+   CARTOON BACKGROUND
+========================================================= */
+
+.ai-page::before {
+
+  content: "✦     ☁️        ✦          🚌        ✦";
+
+  position: absolute;
+
+  top: 105px;
+  left: -10%;
+
+  width: 120%;
+
+  font-size: 35px;
+
+  letter-spacing: 45px;
+
+  opacity: .55;
+
+  white-space: nowrap;
+
+  animation:
+    aiSkyMove 12s linear infinite;
+
+}
+
+
+@keyframes aiSkyMove {
+
+  from {
+
+    transform:
+      translateX(-80px);
+
+  }
+
+  to {
+
+    transform:
+      translateX(80px);
+
+  }
+
+}
+
+
+/* =========================================================
+   ROAD AT BOTTOM
+========================================================= */
+
+.ai-page::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: -5%;
+
+  bottom: -45px;
+
+  width: 110%;
+
+  height: 170px;
+
+  background:
+    #123d32;
+
+  transform:
+    rotate(-3deg);
+
+  border-top:
+    8px solid #ff91b5;
+
+  box-shadow:
+    inset 0 15px 0 rgba(255,255,255,.08);
+
+}
+
+
+/* ROAD DASHES */
+
+.ai-box::after {
+
+  content: "";
+
+  position: absolute;
+
+  left: -10%;
+
+  bottom: -72px;
+
+  width: 120%;
+
+  height: 8px;
+
+  z-index: 1;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #ffe04f 0 55px,
+      transparent 55px 110px
+    );
+
+  transform:
+    rotate(-3deg);
+
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.ai-page h1 {
+
+  position: relative;
+
+  z-index: 5;
+
+  margin:
+    0 0 35px;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2.5rem, 6vw, 4.5rem);
+
+  font-weight:
+    900;
+
+  line-height:
+    1;
+
+  color:
+    #123d32;
+
+  text-shadow:
+    5px 6px 0 #ffe04f;
+
+  animation:
+    aiTitle 3s ease-in-out infinite;
+
+}
+
+
+@keyframes aiTitle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-1deg);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(1deg)
+      translateY(-5px);
+
+  }
+
+}
+
+
+/* =========================================================
+   AI BOX
+========================================================= */
+
+.ai-box {
+
+  position: relative;
+
+  z-index: 10;
+
+  width:
+    min(760px, 100%);
+
+  min-height:
+    430px;
+
+  padding:
+    42px;
+
+  border:
+    5px solid #123d32;
+
+  border-radius:
+    35px;
+
+  background:
+    rgba(255,255,255,.95);
+
+  box-shadow:
+    10px 12px 0 #123d32;
+
+  text-align:
+    center;
+
+  overflow:
+    hidden;
+
+  animation:
+    aiBoxEnter .7s ease;
+
+}
+
+
+@keyframes aiBoxEnter {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(35px)
+      scale(.96);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+/* =========================================================
+   AI ROBOT DECORATION
+========================================================= */
+
+.ai-box::before {
+
+  content:
+    "🤖";
+
+  position:
+    absolute;
+
+  top:
+    -28px;
+
+  left:
+    30px;
+
+  width:
+    70px;
+
+  height:
+    70px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    22px;
+
+  background:
+    #b9ee70;
+
+  font-size:
+    35px;
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+  animation:
+    robotFloat 2.5s ease-in-out infinite;
+
+}
+
+
+@keyframes robotFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-3deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-8px)
+      rotate(3deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.ai-box > p {
+
+  margin:
+    10px 0 25px;
+
+  color:
+    #123d32;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.ai-box input {
+
+  width:
+    100%;
+
+  height:
+    58px;
+
+  padding:
+    0 20px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    17px;
+
+  outline:
+    none;
+
+  background:
+    #f4ffe7;
+
+  color:
+    #123d32;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    600;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.ai-box input::placeholder {
+
+  color:
+    rgba(18,61,50,.5);
+
+}
+
+
+.ai-box input:focus {
+
+  background:
+    white;
+
+  border-color:
+    #69c94d;
+
+  box-shadow:
+    0 0 0 5px
+    rgba(105,201,77,.2);
+
+  transform:
+    translateY(-2px);
+
+}
+
+
+/* =========================================================
+   ASK AI BUTTON
+========================================================= */
+
+.ai-box button {
+
+  margin-top:
+    17px;
+
+  padding:
+    14px 34px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    16px;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+  transition:
+    .2s ease;
+
+}
+
+
+.ai-box button:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-5px)
+    rotate(-2deg);
+
+  box-shadow:
+    6px 9px 0 #123d32;
+
+}
+
+
+.ai-box button:active {
+
+  transform:
+    translateY(2px);
+
+  box-shadow:
+    2px 3px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   AI RESPONSE
+========================================================= */
+
+.ai-response {
+
+  position:
+    relative;
+
+  margin-top:
+    28px;
+
+  min-height:
+    125px;
+
+  padding:
+    22px 25px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    22px;
+
+  background:
+    #73dcff;
+
+  color:
+    #123d32;
+
+  text-align:
+    left;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    600;
+
+  line-height:
+    1.7;
+
+  white-space:
+    pre-wrap;
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   RESPONSE BUBBLE
+========================================================= */
+
+.ai-response::before {
+
+  content:
+    "🤖 SafeYatra AI";
+
+  position:
+    absolute;
+
+  top:
+    -16px;
+
+  left:
+    18px;
+
+  padding:
+    5px 12px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    10px;
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  font-size:
+    .7rem;
+
+  font-weight:
+    900;
+
+}
+
+
+/* =========================================================
+   THINKING ANIMATION
+========================================================= */
+
+.ai-response {
+
+  overflow-wrap:
+    anywhere;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .ai-page {
+
+    padding:
+      115px 15px 90px;
+
+  }
+
+  .ai-page h1 {
+
+    font-size:
+      2.5rem;
+
+    margin-bottom:
+      28px;
+
+  }
+
+  .ai-box {
+
+    padding:
+      38px 20px 25px;
+
+    border-radius:
+      27px;
+
+    box-shadow:
+      7px 8px 0 #123d32;
+
+  }
+
+  .ai-box::before {
+
+    width:
+      58px;
+
+    height:
+      58px;
+
+    font-size:
+      28px;
+
+    left:
+      18px;
+
+  }
+
+  .ai-box input {
+
+    height:
+      54px;
+
+    font-size:
+      .85rem;
+
+  }
+
+  .ai-box button {
+
+    width:
+      100%;
+
+  }
+
+  .ai-response {
+
+    min-height:
+      140px;
+
+    padding:
+      22px 17px;
+
+    font-size:
+      .85rem;
+
+  }
+
+}/* =========================================================
+   🚌🚕 SAFEYATRA MOVING VEHICLES
+========================================================= */
+
+/* MAIN BUS */
+
+.ai-page {
+
+  --vehicle-speed: 9s;
+
+}
+
+
+/* CREATE VEHICLE */
+
+.ai-page .ai-box {
+
+  /* existing box stays same */
+
+}
+
+
+/* BIG BUS ON ROAD */
+
+.ai-page::marker {
+  content: "";
+}
+
+
+/* bus using pseudo element */
+
+.ai-page {
+
+  isolation: isolate;
+
+}
+
+
+
+
+@keyframes busDrive {
+
+  0% {
+
+    left:
+      -120px;
+
+    transform:
+      translateY(0)
+      rotate(-1deg);
+
+  }
+
+  20% {
+
+    transform:
+      translateY(-5px)
+      rotate(1deg);
+
+  }
+
+  40% {
+
+    transform:
+      translateY(0)
+      rotate(-1deg);
+
+  }
+
+  60% {
+
+    transform:
+      translateY(-4px)
+      rotate(1deg);
+
+  }
+
+  80% {
+
+    transform:
+      translateY(0)
+      rotate(-1deg);
+
+  }
+
+  100% {
+
+    left:
+      calc(100vw + 120px);
+
+    transform:
+      translateY(-2px)
+      rotate(1deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   SECOND VEHICLE
+========================================================= */
+
+.ai-page .ai-box {
+
+  overflow:
+    visible;
+
+}
+
+
+/* little car */
+
+.ai-page .ai-box::before {
+
+  /* KEEP ROBOT — car is separate */
+
+  content:
+    "🤖";
+
+}
+
+
+/* =========================================================
+   FLOATING CAR
+========================================================= */
+
+.ai-vehicle {
+  position: fixed;
+  left: -100px;
+  bottom: 45px;
+
+  z-index: 100;
+
+  font-size: 60px;
+
+  filter: drop-shadow(3px 5px 0 #123d32);
+
+  pointer-events: none;
+
+  animation: vehicleDrive 10s linear infinite;
+}
+
+
+.ai-car {
+  position: fixed;
+  left: -100px;
+  bottom: 88px;
+
+  z-index: 101;
+
+  font-size: 38px;
+
+  filter: drop-shadow(2px 4px 0 #123d32);
+
+  pointer-events: none;
+
+  animation: carDrive2 14s linear infinite;
+}
+
+
+@keyframes vehicleDrive {
+
+  0% {
+    left: -100px;
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  25% {
+    transform: translateY(-5px) rotate(2deg);
+  }
+
+  50% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  75% {
+    transform: translateY(-4px) rotate(2deg);
+  }
+
+  100% {
+    left: calc(100vw + 100px);
+    transform: translateY(0) rotate(-2deg);
+  }
+
+}
+
+
+@keyframes carDrive2 {
+
+  0% {
+    left: -100px;
+  }
+
+  45% {
+    transform: translateY(-5px);
+  }
+
+  50% {
+    transform: translateY(0);
+  }
+
+  100% {
+    left: calc(100vw + 100px);
+  }
+
+}
+
+
+@media (max-width: 650px) {
+
+  .ai-vehicle {
+    font-size: 42px;
+    bottom: 38px;
+  }
+
+  .ai-car {
+    font-size: 30px;
+    bottom: 70px;
+  }
+
+}
+
+
+@keyframes carDrive {
+
+  0% {
+
+    left:
+      -100px;
+
+    transform:
+      rotate(0deg);
+
+  }
+
+  45% {
+
+    transform:
+      rotate(-2deg)
+      translateY(-4px);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(2deg)
+      translateY(0);
+
+  }
+
+  100% {
+
+    left:
+      calc(100vw + 100px);
+
+    transform:
+      rotate(0deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   LITTLE ROAD SIGNS
+========================================================= */
+
+.ai-page h1::before {
+
+  content:
+    "⚠️";
+
+  position:
+    absolute;
+
+  font-size:
+    28px;
+
+  left:
+    -55px;
+
+  bottom:
+    -105px;
+
+  animation:
+    signBounce 2s ease-in-out infinite;
+
+}
+
+
+@keyframes signBounce {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-5deg);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(5deg)
+      translateY(-5px);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE VEHICLES
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .ai-page .ai-box::after {
+
+    font-size:
+      42px;
+
+    bottom:
+      37px;
+
+  }
+
+  .ai-page h1::after {
+
+    font-size:
+      32px;
+
+    bottom:
+      -95px;
+
+  }
+
+  .ai-page h1::before {
+
+    font-size:
+      22px;
+
+    left:
+      -25px;
+
+  }
+
+}
+.hero-subtitle {
+
+  max-width: 680px;
+
+  margin: 20px auto 30px;
+
+  color: #123d32;
+
+  font-size: 1.15rem;
+
+  font-weight: 700;
+
+  line-height: 1.7;
+
+}
+
+
+.hero-subtitle strong {
+
+  display: inline-block;
+
+  color: #123d32;
+
+  background: #ffe04f;
+
+  padding: 3px 10px;
+
+  border-radius: 10px;
+
+  border: 2px solid #123d32;
+
+  transform: rotate(-1deg);
+
+  box-shadow: 3px 3px 0 #123d32;
+
+}/* =========================================================
+   🧭 SAFETYATRA EXPLORE — EXTRA CRAZY
+========================================================= */
+
+.explore-page {
+
+  position: relative;
+
+  min-height: 100vh;
+
+  padding:
+    145px 30px 100px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #b9ee70,
+      #ffe05a 45%,
+      #73dcff 100%
+    );
+
+}
+
+
+/* =========================================================
+   FLOATING BACKGROUND STUFF
+========================================================= */
+
+.explore-page::before {
+
+  content:
+    "🚌        ✦        🧭        ☁️        ✦        🚗";
+
+  position: absolute;
+
+  top: 110px;
+  left: -10%;
+
+  width: 120%;
+
+  white-space: nowrap;
+
+  font-size: 35px;
+
+  letter-spacing: 35px;
+
+  opacity: .5;
+
+  animation:
+    exploreSky 14s linear infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes exploreSky {
+
+  from {
+    transform: translateX(-70px);
+  }
+
+  to {
+    transform: translateX(100px);
+  }
+
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.explore-page h1 {
+
+  position: relative;
+
+  z-index: 2;
+
+  margin:
+    0 auto 10px;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2.4rem, 5vw, 4rem);
+
+  font-weight:
+    900;
+
+  color:
+    #123d32;
+
+  text-shadow:
+    5px 5px 0 #ffe04f;
+
+}
+
+
+.explore-page > p {
+
+  position: relative;
+
+  z-index: 2;
+
+  max-width:
+    700px;
+
+  margin:
+    0 auto 35px;
+
+  text-align:
+    center;
+
+  color:
+    #123d32;
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   SEARCH BOX
+========================================================= */
+
+.explore-search {
+
+  position: relative;
+
+  z-index: 5;
+
+  width:
+    min(720px, 100%);
+
+  margin:
+    0 auto 55px;
+
+  display:
+    flex;
+
+  gap:
+    10px;
+
+  padding:
+    10px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    22px;
+
+  background:
+    rgba(255,255,255,.95);
+
+  box-shadow:
+    7px 8px 0 #123d32;
+
+}
+
+
+.explore-search input {
+
+  flex: 1;
+
+  min-width:
+    0;
+
+  border:
+    none;
+
+  outline:
+    none;
+
+  padding:
+    15px 18px;
+
+  border-radius:
+    14px;
+
+  background:
+    #f4ffe7;
+
+  color:
+    #123d32;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    700;
+
+}
+
+
+.explore-search button {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  gap:
+    8px;
+
+  padding:
+    13px 22px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    15px;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    .2s ease;
+
+}
+
+
+.explore-search button:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-4px)
+    rotate(-1deg);
+
+}
+
+
+/* =========================================================
+   RESULTS GRID
+========================================================= */
+
+.explore-grid {
+
+  position:
+    relative;
+
+  z-index:
+    3;
+
+  width:
+    min(1200px, 100%);
+
+  margin:
+    0 auto;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+
+  gap:
+    25px;
+
+}
+
+
+/* =========================================================
+   PLACE CARD
+========================================================= */
+
+.explore-card {
+
+  position:
+    relative;
+
+  padding:
+    27px;
+
+  min-height:
+    270px;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  background:
+    rgba(255,255,255,.96);
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    27px;
+
+  box-shadow:
+    6px 7px 0 #123d32;
+
+  transition:
+    .3s ease;
+
+  overflow:
+    hidden;
+
+}
+
+
+/* COLOURFUL CARD TOP */
+
+.explore-card::before {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    0;
+
+  left:
+    0;
+
+  width:
+    100%;
+
+  height:
+    8px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff719d,
+      #ffe04f,
+      #73dcff,
+      #b9ee70
+    );
+
+}
+
+
+/* HOVER */
+
+.explore-card:hover {
+
+  transform:
+    translateY(-10px)
+    rotate(-1deg);
+
+  box-shadow:
+    10px 12px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.explore-icon {
+
+  width:
+    58px;
+
+  height:
+    58px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  margin-bottom:
+    14px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    18px;
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  font-size:
+    23px;
+
+  box-shadow:
+    4px 4px 0 #123d32;
+
+  animation:
+    exploreIcon 3s ease-in-out infinite;
+
+}
+
+
+@keyframes exploreIcon {
+
+  0%,
+  100% {
+    transform:
+      rotate(-2deg);
+  }
+
+  50% {
+    transform:
+      rotate(3deg)
+      translateY(-3px);
+  }
+
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.explore-card h3 {
+
+  margin:
+    0 0 8px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.25rem;
+
+  font-weight:
+    900;
+
+}
+
+
+/* =========================================================
+   ADDRESS
+========================================================= */
+
+.explore-card p {
+
+  margin:
+    0 0 20px;
+
+  color:
+    #31594e;
+
+  font-size:
+    .85rem;
+
+  line-height:
+    1.5;
+
+  font-weight:
+    600;
+
+}
+
+
+/* =========================================================
+   OPEN MAPS BUTTON
+========================================================= */
+
+.explore-btn {
+
+  margin-top:
+    auto;
+
+  width:
+    100%;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    9px;
+
+  padding:
+    13px 15px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    15px;
+
+  background:
+    #b9ee70;
+
+  color:
+    #123d32;
+
+  font-size:
+    .85rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    .2s ease;
+
+}
+
+
+/* BUTTON HOVER */
+
+.explore-btn:hover {
+
+  background:
+    #73dcff;
+
+  transform:
+    translateY(-4px);
+
+  box-shadow:
+    5px 7px 0 #123d32;
+
+}
+
+
+/* ICON INSIDE BUTTON */
+
+.explore-btn svg {
+
+  transition:
+    .2s ease;
+
+}
+
+
+.explore-btn:hover svg {
+
+  transform:
+    scale(1.2)
+    rotate(-8deg);
+
+}
+
+
+/* =========================================================
+   SEARCHING TEXT
+========================================================= */
+
+.explore-page h2 {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  width:
+    fit-content;
+
+  margin:
+    20px auto 40px;
+
+  padding:
+    12px 20px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    15px;
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  animation:
+    searching 1s ease-in-out infinite alternate;
+
+}
+
+
+@keyframes searching {
+
+  from {
+    transform:
+      rotate(-1deg);
+  }
+
+  to {
+    transform:
+      rotate(1deg)
+      translateY(-3px);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .explore-page {
+
+    padding:
+      115px 15px 70px;
+
+  }
+
+  .explore-page h1 {
+
+    font-size:
+      2.5rem;
+
+  }
+
+  .explore-search {
+
+    flex-direction:
+      column;
+
+    border-radius:
+      20px;
+
+  }
+
+  .explore-search button {
+
+    justify-content:
+      center;
+
+  }
+
+  .explore-grid {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+  .explore-card {
+
+    min-height:
+      250px;
+
+  }
+
+}
+/* =========================================================
+   ☀️🌈 SAFEYATRA WEATHER
+   CARTOON / PLAYFUL WEATHER PAGE
+========================================================= */
+
+.weather-page {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 145px 25px 110px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #63dfff 0%,
+      #8fe8dc 35%,
+      #c8ef78 70%,
+      #ffe45c 100%
+    );
+
+}
+
+
+/* =========================================================
+   FLOATING CLOUDS
+========================================================= */
+
+.weather-page::before {
+
+  content:
+    "☁️        ☁️             ☁️        ☁️";
+
+  position: absolute;
+
+  top: 105px;
+
+  left: -10%;
+
+  width: 120%;
+
+  font-size: 42px;
+
+  letter-spacing: 35px;
+
+  white-space: nowrap;
+
+  opacity: .65;
+
+  animation:
+    weatherClouds 18s linear infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes weatherClouds {
+
+  0% {
+    transform:
+      translateX(-100px);
+  }
+
+  50% {
+    transform:
+      translateX(80px)
+      translateY(-8px);
+  }
+
+  100% {
+    transform:
+      translateX(-100px);
+  }
+
+}
+
+
+/* =========================================================
+   FLOATING SUN
+========================================================= */
+
+.weather-page::after {
+
+  content:
+    "☀️";
+
+  position: absolute;
+
+  top: 145px;
+
+  right: 8%;
+
+  font-size: 75px;
+
+  filter:
+    drop-shadow(0 0 18px rgba(255,210,40,.7));
+
+  animation:
+    weatherSun 3s ease-in-out infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes weatherSun {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-5deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(8deg)
+      scale(1.12);
+
+  }
+
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.weather-page h1 {
+
+  position: relative;
+
+  z-index: 5;
+
+  margin:
+    0 0 35px;
+
+  text-align: center;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2.5rem, 6vw, 4.3rem);
+
+  font-weight:
+    900;
+
+  color:
+    #123d32;
+
+  text-shadow:
+    5px 6px 0 #ffe04f;
+
+  animation:
+    weatherTitle 3s ease-in-out infinite;
+
+}
+
+
+@keyframes weatherTitle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-1deg);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(1deg)
+      translateY(-5px);
+
+  }
+
+}
+
+
+/* little weather emoji */
+
+.weather-page h1::before {
+
+  content:
+    "🌤️";
+
+  position: absolute;
+
+  left:
+    -65px;
+
+  top:
+    -15px;
+
+  font-size:
+    38px;
+
+  animation:
+    weatherEmoji 2s ease-in-out infinite;
+
+}
+
+
+@keyframes weatherEmoji {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-5deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-8px)
+      rotate(5deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   SEARCH BAR
+========================================================= */
+
+.weather-search {
+
+  position: relative;
+
+  z-index: 10;
+
+  width:
+    min(720px, 100%);
+
+  display:
+    flex;
+
+  gap:
+    10px;
+
+  padding:
+    10px;
+
+  margin:
+    0 auto 50px;
+
+  background:
+    rgba(255,255,255,.94);
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    23px;
+
+  box-shadow:
+    8px 9px 0 #123d32;
+
+  transition:
+    .3s ease;
+
+}
+
+
+.weather-search:hover {
+
+  transform:
+    translateY(-4px)
+    rotate(-.5deg);
+
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.weather-search input {
+
+  flex:
+    1;
+
+  min-width:
+    0;
+
+  height:
+    56px;
+
+  padding:
+    0 20px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    16px;
+
+  outline:
+    none;
+
+  background:
+    #efffdc;
+
+  color:
+    #123d32;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    700;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.weather-search input::placeholder {
+
+  color:
+    rgba(18,61,50,.5);
+
+}
+
+
+.weather-search input:focus {
+
+  background:
+    white;
+
+  border-color:
+    #ff719d;
+
+  box-shadow:
+    0 0 0 5px
+    rgba(255,113,157,.18);
+
+}
+
+
+/* =========================================================
+   WEATHER BUTTON
+========================================================= */
+
+.weather-search button {
+
+  height:
+    56px;
+
+  padding:
+    0 25px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    16px;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    .2s ease;
+
+}
+
+
+.weather-search button:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-4px)
+    rotate(-2deg);
+
+  box-shadow:
+    5px 7px 0 #123d32;
+
+}
+
+
+.weather-search button:active {
+
+  transform:
+    translateY(2px);
+
+  box-shadow:
+    2px 3px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   WEATHER CARD
+========================================================= */
+
+.weather-card {
+
+  position:
+    relative;
+
+  z-index:
+    10;
+
+  width:
+    min(650px, 100%);
+
+  padding:
+    35px;
+
+  border:
+    5px solid #123d32;
+
+  border-radius:
+    32px;
+
+  background:
+    rgba(255,255,255,.96);
+
+  box-shadow:
+    9px 10px 0 #123d32;
+
+  overflow:
+    hidden;
+
+  animation:
+    weatherCardIn .6s ease;
+
+}
+
+
+@keyframes weatherCardIn {
+
+  from {
+
+    opacity:
+      0;
+
+    transform:
+      translateY(30px)
+      scale(.94);
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+/* =========================================================
+   CARD TOP COLOUR STRIPE
+========================================================= */
+
+.weather-card::before {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    0;
+
+  left:
+    0;
+
+  width:
+    100%;
+
+  height:
+    10px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff719d,
+      #ffe04f,
+      #73dcff,
+      #b9ee70
+    );
+
+}
+
+
+/* =========================================================
+   CARD WEATHER ICON
+========================================================= */
+
+.weather-card::after {
+
+  content:
+    "🌈";
+
+  position:
+    absolute;
+
+  right:
+    25px;
+
+  top:
+    22px;
+
+  font-size:
+    45px;
+
+  animation:
+    rainbowFloat 2.5s ease-in-out infinite;
+
+}
+
+
+@keyframes rainbowFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-4deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-7px)
+      rotate(4deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   CITY NAME
+========================================================= */
+
+.weather-card h2 {
+
+  margin:
+    5px 0 25px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    2.2rem;
+
+  font-weight:
+    900;
+
+}
+
+
+/* =========================================================
+   WEATHER INFORMATION
+========================================================= */
+
+.weather-card p {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    space-between;
+
+  margin:
+    13px 0;
+
+  padding:
+    15px 18px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    15px;
+
+  background:
+    #f4ffe7;
+
+  color:
+    #31594e;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    700;
+
+  transition:
+    .2s ease;
+
+}
+
+
+.weather-card p:nth-of-type(1) {
+
+  background:
+    #ffe98a;
+
+}
+
+
+.weather-card p:nth-of-type(2) {
+
+  background:
+    #8ee8ff;
+
+}
+
+
+.weather-card p:nth-of-type(3) {
+
+  background:
+    #ffacd0;
+
+}
+
+
+.weather-card p:nth-of-type(4) {
+
+  background:
+    #b9ee70;
+
+}
+
+
+.weather-card p:hover {
+
+  transform:
+    translateX(6px)
+    rotate(-1deg);
+
+  box-shadow:
+    4px 4px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   STRONG LABEL
+========================================================= */
+
+.weather-card p strong {
+
+  color:
+    #123d32;
+
+  font-weight:
+    900;
+
+}
+
+
+/* =========================================================
+   LITTLE FLOATING WEATHER DROPS
+========================================================= */
+
+.weather-card h2::before {
+
+  content:
+    "💧";
+
+  display:
+    inline-block;
+
+  margin-right:
+    10px;
+
+  font-size:
+    25px;
+
+  animation:
+    dropBounce 2s ease-in-out infinite;
+
+}
+
+
+@keyframes dropBounce {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-5px);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .weather-page {
+
+    padding:
+      115px 15px 80px;
+
+  }
+
+
+  .weather-page::after {
+
+    top:
+      120px;
+
+    right:
+      5%;
+
+    font-size:
+      50px;
+
+  }
+
+
+  .weather-page h1 {
+
+    font-size:
+      2.5rem;
+
+    margin-bottom:
+      30px;
+
+  }
+
+
+  .weather-page h1::before {
+
+    left:
+      -15px;
+
+    top:
+      -35px;
+
+    font-size:
+      28px;
+
+  }
+
+
+  .weather-search {
+
+    flex-direction:
+      column;
+
+    padding:
+      9px;
+
+  }
+
+
+  .weather-search button {
+
+    width:
+      100%;
+
+  }
+
+
+  .weather-card {
+
+    padding:
+      28px 18px;
+
+    border-radius:
+      25px;
+
+    box-shadow:
+      6px 7px 0 #123d32;
+
+  }
+
+
+  .weather-card h2 {
+
+    font-size:
+      1.8rem;
+
+  }
+
+
+  .weather-card p {
+
+    font-size:
+      .82rem;
+
+    padding:
+      13px;
+
+  }
+
+}/* =========================================================
+   📍🗺️ SAFEYATRA LOCATION
+   CARTOON TRAVEL MAP STYLE
+========================================================= */
+
+.location-page {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  overflow: hidden;
+
+  padding:
+    140px 25px 100px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #73dcff 0%,
+      #b9ee70 45%,
+      #ffe05a 75%,
+      #ff91b5 100%
+    );
+
+  background-size:
+    cover;
+
+  background-position:
+    center;
+
+}
+
+
+/* =========================================================
+   MAP OVERLAY
+========================================================= */
+
+.location-overlay {
+
+  position:
+    absolute;
+
+  inset:
+    0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(115,220,255,.25),
+      rgba(185,238,112,.3),
+      rgba(255,224,90,.25)
+    );
+
+  backdrop-filter:
+    blur(1px);
+
+}
+
+
+/* =========================================================
+   DECORATIVE MAP ROAD
+========================================================= */
+
+.location-page::before {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  width:
+    130%;
+
+  height:
+    130px;
+
+  left:
+    -15%;
+
+  bottom:
+    60px;
+
+  background:
+    #123d32;
+
+  border-top:
+    8px solid #ff719d;
+
+  border-bottom:
+    8px solid #ffe04f;
+
+  transform:
+    rotate(-7deg);
+
+  opacity:
+    .9;
+
+}
+
+
+/* ROAD DASHES */
+
+.location-page::after {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  width:
+    130%;
+
+  height:
+    9px;
+
+  left:
+    -15%;
+
+  bottom:
+    115px;
+
+  background:
+    repeating-linear-gradient(
+      90deg,
+      #ffe04f 0 60px,
+      transparent 60px 120px
+    );
+
+  transform:
+    rotate(-7deg);
+
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.location-content {
+
+  position:
+    relative;
+
+  z-index:
+    10;
+
+  width:
+    min(850px, 100%);
+
+  text-align:
+    center;
+
+}
+
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.location-content h1 {
+
+  margin:
+    0 0 35px;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2.5rem, 6vw, 4.4rem);
+
+  font-weight:
+    900;
+
+  color:
+    #123d32;
+
+  text-shadow:
+    5px 6px 0 #ffe04f;
+
+  animation:
+    locationTitle 3s ease-in-out infinite;
+
+}
+
+
+@keyframes locationTitle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-1deg);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(1deg)
+      translateY(-5px);
+
+  }
+
+}
+
+
+/* PIN ABOVE TITLE */
+
+.location-content h1::before {
+
+  content:
+    "📍";
+
+  display:
+    inline-block;
+
+  margin-right:
+    12px;
+
+  font-size:
+    .75em;
+
+  animation:
+    pinBounce 2s ease-in-out infinite;
+
+}
+
+
+@keyframes pinBounce {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-5deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-10px)
+      rotate(5deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   LOCATE ME BUTTON
+========================================================= */
+
+.location-btn {
+
+  position:
+    relative;
+
+  padding:
+    16px 35px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    18px;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.05rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    6px 7px 0 #123d32;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.location-btn::before {
+
+  content:
+    "📍";
+
+  margin-right:
+    8px;
+
+}
+
+
+.location-btn:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-6px)
+    rotate(-2deg);
+
+  box-shadow:
+    8px 10px 0 #123d32;
+
+}
+
+
+.location-btn:active {
+
+  transform:
+    translateY(2px);
+
+  box-shadow:
+    3px 4px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   LOCATION CARD
+========================================================= */
+
+.location-card {
+
+  position:
+    relative;
+
+  width:
+    min(700px, 100%);
+
+  margin:
+    40px auto 0;
+
+  padding:
+    35px;
+
+  background:
+    rgba(255,255,255,.96);
+
+  border:
+    5px solid #123d32;
+
+  border-radius:
+    32px;
+
+  box-shadow:
+    9px 10px 0 #123d32;
+
+  animation:
+    locationCardIn .6s ease;
+
+}
+
+
+@keyframes locationCardIn {
+
+  from {
+
+    opacity:
+      0;
+
+    transform:
+      translateY(35px)
+      scale(.94);
+
+  }
+
+  to {
+
+    opacity:
+      1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+
+/* CARD TOP STRIPE */
+
+.location-card::before {
+
+  content:
+    "";
+
+  position:
+    absolute;
+
+  top:
+    0;
+
+  left:
+    0;
+
+  width:
+    100%;
+
+  height:
+    10px;
+
+  border-radius:
+    25px 25px 0 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff719d,
+      #ffe04f,
+      #73dcff,
+      #b9ee70
+    );
+
+}
+
+
+/* =========================================================
+   CURRENT LOCATION TITLE
+========================================================= */
+
+.location-card h2 {
+
+  margin:
+    5px 0 28px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.8rem;
+
+  font-weight:
+    900;
+
+}
+
+
+.location-card h2::before {
+
+  content:
+    "🗺️";
+
+  margin-right:
+    10px;
+
+}
+
+
+/* =========================================================
+   COORDINATES
+========================================================= */
+
+.coordinates {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap:
+    18px;
+
+  margin-bottom:
+    28px;
+
+}
+
+
+.coordinates > div {
+
+  padding:
+    20px 15px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    19px;
+
+  background:
+    #efffdc;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.coordinates > div:first-child {
+
+  background:
+    #8ee8ff;
+
+}
+
+
+.coordinates > div:last-child {
+
+  background:
+    #ffacd0;
+
+}
+
+
+.coordinates > div:hover {
+
+  transform:
+    translateY(-6px)
+    rotate(-1deg);
+
+}
+
+
+.coordinates span {
+
+  display:
+    block;
+
+  margin-bottom:
+    7px;
+
+  color:
+    #31594e;
+
+  font-size:
+    .8rem;
+
+  font-weight:
+    900;
+
+  text-transform:
+    uppercase;
+
+  letter-spacing:
+    1px;
+
+}
+
+
+.coordinates strong {
+
+  display:
+    block;
+
+  color:
+    #123d32;
+
+  font-size:
+    .9rem;
+
+  word-break:
+    break-all;
+
+}
+
+
+/* =========================================================
+   MAP BUTTONS
+========================================================= */
+
+.map-buttons {
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap:
+    15px;
+
+}
+
+
+.map-btn {
+
+  min-height:
+    60px;
+
+  padding:
+    13px 18px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    17px;
+
+  background:
+    #b9ee70;
+
+  color:
+    #123d32;
+
+  font-size:
+    .9rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    4px 5px 0 #123d32;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.map-btn:first-child {
+
+  background:
+    #73dcff;
+
+}
+
+
+.map-btn:last-child {
+
+  background:
+    #ffe04f;
+
+}
+
+
+.map-btn::before {
+
+  margin-right:
+    7px;
+
+}
+
+
+.map-btn:first-child::before {
+
+  content:
+    "🏥";
+
+}
+
+
+.map-btn:last-child::before {
+
+  content:
+    "👮";
+
+}
+
+
+.map-btn:hover {
+
+  transform:
+    translateY(-5px)
+    rotate(-1deg);
+
+  box-shadow:
+    6px 8px 0 #123d32;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .location-page {
+
+    padding:
+      115px 15px 80px;
+
+  }
+
+
+  .location-content h1 {
+
+    font-size:
+      2.5rem;
+
+  }
+
+
+  .location-card {
+
+    padding:
+      28px 18px;
+
+    border-radius:
+      25px;
+
+    box-shadow:
+      6px 7px 0 #123d32;
+
+  }
+
+
+  .coordinates {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .map-buttons {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .location-btn {
+
+    width:
+      100%;
+
+  }
+
+}
+ /* =========================================================
+    👤 SAFEYATRA PROFILE
+    PLAYFUL / CARTOON / PREMIUM
+ ========================================================= */
+
+.profile-page {
+
+  min-height: 100vh;
+
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 145px 25px 100px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #73dcff 0%,
+      #b9ee70 38%,
+      #ffe05a 68%,
+      #ff91b5 100%
+    );
+
+}
+
+
+/* =========================================================
+   FLOATING SKY DECORATION
+========================================================= */
+
+.profile-page::before {
+
+  content:
+    "☁️       ✦       🚌       ✦       ☁️       🚗";
+
+  position: absolute;
+
+  top: 105px;
+
+  left: -10%;
+
+  width: 120%;
+
+  font-size: 36px;
+
+  letter-spacing: 30px;
+
+  white-space: nowrap;
+
+  opacity: .55;
+
+  animation:
+    profileSky 15s linear infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes profileSky {
+
+  0% {
+    transform:
+      translateX(-100px);
+  }
+
+  50% {
+    transform:
+      translateX(100px)
+      translateY(-8px);
+  }
+
+  100% {
+    transform:
+      translateX(-100px);
+  }
+
+}
+
+
+/* =========================================================
+   DECORATIVE ROAD
+========================================================= */
+
+.profile-page::after {
+
+  content:
+    "";
+
+  position: absolute;
+
+  left: -10%;
+
+  bottom: 45px;
+
+  width: 120%;
+
+  height: 100px;
+
+  background:
+    #123d32;
+
+  border-top:
+    8px solid #ff719d;
+
+  border-bottom:
+    7px solid #ffe04f;
+
+  transform:
+    rotate(-4deg);
+
+}
+
+
+/* =========================================================
+   PROFILE CARD
+========================================================= */
+
+.profile-card {
+
+  position: relative;
+
+  z-index: 10;
+
+  width:
+    min(520px, 100%);
+
+  padding:
+    45px 40px 38px;
+
+  text-align:
+    center;
+
+  background:
+    rgba(255,255,255,.97);
+
+  border:
+    5px solid #123d32;
+
+  border-radius:
+    38px;
+
+  box-shadow:
+    11px 12px 0 #123d32;
+
+  animation:
+    profileAppear .7s ease;
+
+  overflow:
+    hidden;
+
+}
+
+
+@keyframes profileAppear {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(40px)
+      rotate(-2deg)
+      scale(.94);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      rotate(0)
+      scale(1);
+
+  }
+
+}
+
+
+/* =========================================================
+   TOP COLOUR STRIPE
+========================================================= */
+
+.profile-card::before {
+
+  content:
+    "";
+
+  position: absolute;
+
+  top: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 11px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff719d,
+      #ffe04f,
+      #73dcff,
+      #b9ee70
+    );
+
+}
+
+
+/* =========================================================
+   PROFILE PHOTO
+========================================================= */
+
+.profile-card img {
+
+  width:
+    135px;
+
+  height:
+    135px;
+
+  object-fit:
+    cover;
+
+  border:
+    6px solid #123d32;
+
+  border-radius:
+    50%;
+
+  background:
+    #ffe04f;
+
+  box-shadow:
+    7px 8px 0 #123d32;
+
+  margin:
+    5px auto 25px;
+
+  display:
+    block;
+
+  transition:
+    .3s ease;
+
+  animation:
+    avatarFloat 3s ease-in-out infinite;
+
+}
+
+
+.profile-card img:hover {
+
+  transform:
+    scale(1.08)
+    rotate(4deg);
+
+  box-shadow:
+    9px 10px 0 #123d32;
+
+}
+
+
+@keyframes avatarFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-7px);
+
+  }
+
+}
+
+
+/* =========================================================
+   USER NAME
+========================================================= */
+
+.profile-card h2 {
+
+  margin:
+    0 0 12px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    2.1rem;
+
+  font-weight:
+    900;
+
+  text-shadow:
+    3px 3px 0 #ffe04f;
+
+}
+
+
+/* =========================================================
+   PROFILE INFORMATION
+========================================================= */
+
+.profile-card p {
+
+  margin:
+    10px 0;
+
+  padding:
+    12px 16px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    14px;
+
+  color:
+    #123d32;
+
+  font-size:
+    .9rem;
+
+  font-weight:
+    700;
+
+  background:
+    #f4ffe7;
+
+  transition:
+    .2s ease;
+
+}
+
+
+/* EMAIL */
+
+.profile-card p:nth-of-type(1) {
+
+  background:
+    #8ee8ff;
+
+  overflow-wrap:
+    anywhere;
+
+}
+
+
+/* SAFEYATRA USER */
+
+.profile-card p:nth-of-type(2) {
+
+  background:
+    #ffe98a;
+
+}
+
+
+/* GOOGLE */
+
+.profile-card p:nth-of-type(3) {
+
+  background:
+    #ffacd0;
+
+}
+
+
+/* HOVER INFO */
+
+.profile-card p:hover {
+
+  transform:
+    translateX(5px)
+    rotate(-1deg);
+
+  box-shadow:
+    3px 4px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   LOGOUT BUTTON
+========================================================= */
+
+.logout-btn {
+
+  width:
+    100%;
+
+  margin-top:
+    18px;
+
+  padding:
+    15px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    17px;
+
+  background:
+    #ff719d;
+
+  color:
+    white;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+  transition:
+    .2s ease;
+
+}
+
+
+.logout-btn::before {
+
+  content:
+    "🚪 ";
+
+}
+
+
+.logout-btn:hover {
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-5px)
+    rotate(-1deg);
+
+  box-shadow:
+    7px 9px 0 #123d32;
+
+}
+
+
+.logout-btn:active {
+
+  transform:
+    translateY(2px);
+
+  box-shadow:
+    2px 3px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   LITTLE PROFILE BADGE
+========================================================= */
+
+.profile-card h2::before {
+
+  content:
+    "✨";
+
+  display:
+    inline-block;
+
+  margin-right:
+    8px;
+
+  font-size:
+    .6em;
+
+  animation:
+    sparkle 1.8s ease-in-out infinite;
+
+}
+
+
+@keyframes sparkle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-10deg)
+      scale(1);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(10deg)
+      scale(1.2);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .profile-page {
+
+    padding:
+      115px 15px 80px;
+
+  }
+
+  .profile-card {
+
+    padding:
+      38px 20px 28px;
+
+    border-radius:
+      29px;
+
+    box-shadow:
+      7px 8px 0 #123d32;
+
+  }
+
+  .profile-card img {
+
+    width:
+      110px;
+
+    height:
+      110px;
+
+  }
+
+  .profile-card h2 {
+
+    font-size:
+      1.7rem;
+
+  }
+
+}/* =========================================================
+   🚨 SAFEYATRA EMERGENCY BANNER
+========================================================= */
+
+.banner {
+
+  position: relative;
+
+  width: min(1150px, 90%);
+
+  margin: 70px auto;
+
+  padding: 55px 60px;
+
+  border: 5px solid #123d32;
+
+  border-radius: 35px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      120deg,
+      #ff719d,
+      #ffe04f 48%,
+      #b9ee70
+    );
+
+  box-shadow:
+    10px 11px 0 #123d32;
+
+  text-align: center;
+
+  isolation: isolate;
+
+}
+
+
+/* decorative circles */
+
+.banner::before {
+
+  content: "🚗     🚑     🚨     🚌";
+
+  position: absolute;
+
+  top: 12px;
+
+  left: -5%;
+
+  width: 110%;
+
+  font-size: 30px;
+
+  letter-spacing: 25px;
+
+  opacity: .55;
+
+  animation:
+    bannerVehicles 12s linear infinite;
+
+  z-index: -1;
+
+}
+
+
+@keyframes bannerVehicles {
+
+  from {
+    transform: translateX(-80px);
+  }
+
+  to {
+    transform: translateX(100px);
+  }
+
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.banner h2 {
+
+  margin:
+    0 0 15px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2rem, 5vw, 3.2rem);
+
+  font-weight:
+    900;
+
+  text-shadow:
+    4px 4px 0 white;
+
+}
+
+
+.banner h2::before {
+
+  content:
+    "🛡️ ";
+
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.banner p {
+
+  max-width:
+    750px;
+
+  margin:
+    0 auto 30px;
+
+  color:
+    #123d32;
+
+  font-size:
+    1.05rem;
+
+  line-height:
+    1.7;
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   EMERGENCY BUTTON
+========================================================= */
+
+.banner a {
+
+  display:
+    inline-flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    10px;
+
+  padding:
+    17px 30px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    18px;
+
+  background:
+    #123d32;
+
+  color:
+    white;
+
+  text-decoration:
+    none;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    1rem;
+
+  font-weight:
+    900;
+
+  box-shadow:
+    6px 7px 0 white;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.banner a::before {
+
+  content:
+    "🚨";
+
+  font-size:
+    1.3rem;
+
+}
+
+
+.banner a:hover {
+
+  background:
+    white;
+
+  color:
+    #123d32;
+
+  transform:
+    translateY(-7px)
+    rotate(-2deg);
+
+  box-shadow:
+    7px 9px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+  .banner {
+
+    width:
+      88%;
+
+    padding:
+      38px 20px;
+
+    border-radius:
+      27px;
+
+    box-shadow:
+      7px 8px 0 #123d32;
+
+  }
+
+  .banner h2 {
+
+    font-size:
+      2rem;
+
+  }
+
+  .banner p {
+
+    font-size:
+      .9rem;
+
+  }
+
+  .banner a {
+
+    width:
+      100%;
+
+    box-sizing:
+      border-box;
+
+  }
+
+}
+/* =========================================================
+   🚗🌈 SAFEYATRA CRAZY TRAVEL BANNER
+========================================================= */
+
+.banner {
+
+  position: relative;
+
+  width: min(1180px, 90%);
+
+  margin: 80px auto;
+
+  min-height: 430px;
+
+  padding: 55px;
+
+  box-sizing: border-box;
+
+  display: grid;
+
+  grid-template-columns: 1.15fr .85fr;
+
+  align-items: center;
+
+  gap: 45px;
+
+  overflow: hidden;
+
+  border: 5px solid #123d32;
+
+  border-radius: 40px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #73dcff 0%,
+      #b9ee70 35%,
+      #ffe04f 68%,
+      #ff91b5 100%
+    );
+
+  box-shadow:
+    12px 13px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   FLOATING CLOUDS + VEHICLES
+========================================================= */
+
+.banner::before {
+
+  content:
+    "☁️       ☁️              🚗             ☁️       🚌";
+
+  position: absolute;
+
+  top: 25px;
+
+  left: -15%;
+
+  width: 130%;
+
+  white-space: nowrap;
+
+  font-size: 35px;
+
+  letter-spacing: 25px;
+
+  opacity: .6;
+
+  animation:
+    bannerSky 15s linear infinite;
+
+  pointer-events: none;
+
+}
+
+
+@keyframes bannerSky {
+
+  0% {
+
+    transform:
+      translateX(-80px);
+
+  }
+
+  50% {
+
+    transform:
+      translateX(100px)
+      translateY(-8px);
+
+  }
+
+  100% {
+
+    transform:
+      translateX(-80px);
+
+  }
+
+}
+
+
+/* =========================================================
+   LITTLE ROAD
+========================================================= */
+
+.banner::after {
+
+  content:
+    "";
+
+  position: absolute;
+
+  left: -5%;
+
+  bottom: -45px;
+
+  width: 110%;
+
+  height: 105px;
+
+  background:
+    #123d32;
+
+  border-top:
+    8px solid #ff719d;
+
+  transform:
+    rotate(-3deg);
+
+  z-index: 0;
+
+}
+
+
+/* =========================================================
+   LEFT SIDE
+========================================================= */
+
+.banner-left {
+
+  position: relative;
+
+  z-index: 3;
+
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.banner-left h2 {
+
+  margin:
+    0 0 18px;
+
+  max-width:
+    600px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    "Trebuchet MS",
+    sans-serif;
+
+  font-size:
+    clamp(2.5rem, 5vw, 4rem);
+
+  line-height:
+    1.05;
+
+  font-weight:
+    900;
+
+  text-shadow:
+    5px 5px 0 #fff;
+
+  animation:
+    bannerTitle 3s ease-in-out infinite;
+
+}
+
+
+@keyframes bannerTitle {
+
+  0%,
+  100% {
+
+    transform:
+      rotate(-1deg);
+
+  }
+
+  50% {
+
+    transform:
+      rotate(1deg)
+      translateY(-4px);
+
+  }
+
+}
+
+
+.banner-left h2::before {
+
+  content:
+    "🛡️ ";
+
+  font-size:
+    .65em;
+
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.banner-left p {
+
+  max-width:
+    610px;
+
+  margin:
+    0 0 28px;
+
+  color:
+    #123d32;
+
+  font-size:
+    1.05rem;
+
+  line-height:
+    1.7;
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   BUTTON CONTAINER
+========================================================= */
+
+.banner-buttons {
+
+  position:
+    relative;
+
+  z-index:
+    5;
+
+  display:
+    flex;
+
+  flex-wrap:
+    wrap;
+
+  gap:
+    15px;
+
+}
+
+
+.banner-buttons a {
+
+  text-decoration:
+    none;
+
+}
+
+
+/* =========================================================
+   START EXPLORING
+========================================================= */
+
+.banner-btn {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    10px;
+
+  padding:
+    15px 22px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    17px;
+
+  background:
+    #123d32;
+
+  color:
+    white;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    5px 6px 0 white;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.banner-btn:hover {
+
+  background:
+    #ff719d;
+
+  transform:
+    translateY(-6px)
+    rotate(-2deg);
+
+  box-shadow:
+    7px 9px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   PROFILE BUTTON
+========================================================= */
+
+.banner-buttons .profile-btn {
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  gap:
+    10px;
+
+  padding:
+    15px 22px;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    17px;
+
+  background:
+    #ffe04f;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    .95rem;
+
+  font-weight:
+    900;
+
+  cursor:
+    pointer;
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+  transition:
+    .25s ease;
+
+}
+
+
+.banner-buttons .profile-btn:hover {
+
+  background:
+    #73dcff;
+
+  transform:
+    translateY(-6px)
+    rotate(2deg);
+
+  box-shadow:
+    7px 9px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.banner-right {
+
+  position:
+    relative;
+
+  z-index:
+    4;
+
+  display:
+    grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap:
+    18px;
+
+}
+
+
+/* =========================================================
+   MINI CARDS
+========================================================= */
+
+.mini-card {
+
+  position:
+    relative;
+
+  min-height:
+    145px;
+
+  padding:
+    20px;
+
+  box-sizing:
+    border-box;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  justify-content:
+    center;
+
+  border:
+    4px solid #123d32;
+
+  border-radius:
+    23px;
+
+  background:
+    rgba(255,255,255,.94);
+
+  box-shadow:
+    5px 6px 0 #123d32;
+
+  transition:
+    .3s ease;
+
+}
+
+
+/* DIFFERENT CARD COLOURS */
+
+.mini-card:nth-child(1) {
+
+  background:
+    #ffacd0;
+
+}
+
+
+.mini-card:nth-child(2) {
+
+  background:
+    #8ee8ff;
+
+}
+
+
+.mini-card:nth-child(3) {
+
+  background:
+    #ffe98a;
+
+}
+
+
+.mini-card:nth-child(4) {
+
+  background:
+    #b9ee70;
+
+}
+
+
+/* =========================================================
+   CARD HOVER
+========================================================= */
+
+.mini-card:hover {
+
+  transform:
+    translateY(-9px)
+    rotate(-2deg)
+    scale(1.03);
+
+  box-shadow:
+    8px 10px 0 #123d32;
+
+}
+
+
+/* =========================================================
+   MINI ICON
+========================================================= */
+
+.mini-icon {
+
+  width:
+    48px;
+
+  height:
+    48px;
+
+  display:
+    flex;
+
+  align-items:
+    center;
+
+  justify-content:
+    center;
+
+  margin-bottom:
+    10px;
+
+  border:
+    3px solid #123d32;
+
+  border-radius:
+    15px;
+
+  background:
+    white;
+
+  color:
+    #123d32;
+
+  font-size:
+    20px;
+
+  box-shadow:
+    3px 4px 0 #123d32;
+
+  animation:
+    miniIconFloat 2.5s ease-in-out infinite;
+
+}
+
+
+.mini-card:nth-child(2) .mini-icon {
+
+  animation-delay:
+    .3s;
+
+}
+
+
+.mini-card:nth-child(3) .mini-icon {
+
+  animation-delay:
+    .6s;
+
+}
+
+
+.mini-card:nth-child(4) .mini-icon {
+
+  animation-delay:
+    .9s;
+
+}
+
+
+@keyframes miniIconFloat {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-5px)
+      rotate(3deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   MINI CARD TEXT
+========================================================= */
+
+.mini-card h3 {
+
+  margin:
+    0 0 5px;
+
+  color:
+    #123d32;
+
+  font-family:
+    "Fredoka",
+    sans-serif;
+
+  font-size:
+    1.05rem;
+
+  font-weight:
+    900;
+
+}
+
+
+.mini-card p {
+
+  margin:
+    0;
+
+  color:
+    #31594e;
+
+  font-size:
+    .78rem;
+
+  line-height:
+    1.4;
+
+  font-weight:
+    700;
+
+}
+
+
+/* =========================================================
+   LITTLE DECORATIVE SPARKLES
+========================================================= */
+
+.banner-left::after {
+
+  content:
+    "✦ ✨ ✦";
+
+  position:
+    absolute;
+
+  left:
+    5px;
+
+  bottom:
+    -45px;
+
+  color:
+    #123d32;
+
+  font-size:
+    25px;
+
+  letter-spacing:
+    10px;
+
+  animation:
+    sparkleMove 2s ease-in-out infinite;
+
+}
+
+
+@keyframes sparkleMove {
+
+  0%,
+  100% {
+
+    transform:
+      translateY(0)
+      rotate(-3deg);
+
+  }
+
+  50% {
+
+    transform:
+      translateY(-7px)
+      rotate(3deg);
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 850px) {
+
+  .banner {
+
+    grid-template-columns:
+      1fr;
+
+    padding:
+      45px 25px;
+
+    margin:
+      60px auto;
+
+  }
+
+
+  .banner-left {
+
+    text-align:
+      center;
+
+  }
+
+
+  .banner-left p {
+
+    margin-left:
+      auto;
+
+    margin-right:
+      auto;
+
+  }
+
+
+  .banner-buttons {
+
+    justify-content:
+      center;
+
+  }
+
+
+  .banner-right {
+
+    width:
+      100%;
+
+  }
+
+}
+
+
+@media (max-width: 550px) {
+
+  .banner {
+
+    width:
+      90%;
+
+    padding:
+      38px 18px;
+
+    border-radius:
+      28px;
+
+    box-shadow:
+      7px 8px 0 #123d32;
+
+  }
+
+
+  .banner-left h2 {
+
+    font-size:
+      2.35rem;
+
+  }
+
+
+  .banner-left p {
+
+    font-size:
+      .9rem;
+
+  }
+
+
+  .banner-buttons {
+
+    flex-direction:
+      column;
+
+  }
+
+
+  .banner-buttons a,
+  .banner-buttons button {
+
+    width:
+      100%;
+
+    box-sizing:
+      border-box;
+
+  }
+
+
+  .banner-right {
+
+    grid-template-columns:
+      1fr;
+
+  }
+
+
+  .mini-card {
+
+    min-height:
+      120px;
+
+  }
+
+}
